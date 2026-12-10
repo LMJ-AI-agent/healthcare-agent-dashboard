@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T03:00:22.082Z",
-  "recordCount": 192,
+  "generatedAt": "2026-12-10T03:00:19.980Z",
+  "recordCount": 193,
   "goals": {
     "weightKg": 62,
     "deadline": "2028-07-22",
@@ -12798,7 +12798,7 @@
       "metrics": {
         "sleepHours": 7.75,
         "steps": 2832,
-        "activeEnergyKcal": 167,
+        "activeEnergyKcal": 174,
         "weightKg": null,
         "bodyMassIndex": null,
         "bodyFatPercent": null
@@ -12834,12 +12834,12 @@
           "bodyFatPercent": null,
           "sleepHours": null,
           "steps": -6096,
-          "activeEnergyKcal": -271
+          "activeEnergyKcal": -264
         },
         "sevenDay": {
           "sleepHours": 6.49,
           "steps": 4921,
-          "activeEnergyKcal": 357,
+          "activeEnergyKcal": 358,
           "weightKg": 83.52,
           "bodyFatPercent": 28.42
         }
@@ -12847,14 +12847,30 @@
     },
     {
       "date": "2026-12-09",
-      "status": "body_only",
-      "bodyCompositionDate": "2026-12-09",
-      "readiness": null,
-      "missing": [],
+      "status": "not_ready",
+      "bodyCompositionDate": "2026-12-10",
+      "readiness": {
+        "ready": false,
+        "checks": {
+          "healthData": true,
+          "sleepData": false,
+          "bodyComposition": false,
+          "ringConnInHealthData": true
+        },
+        "missing": [
+          "bodyComposition"
+        ],
+        "warnings": [
+          "sleepData"
+        ]
+      },
+      "missing": [
+        "bodyComposition"
+      ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": 15,
+        "steps": 175,
+        "activeEnergyKcal": 62,
         "weightKg": null,
         "bodyMassIndex": null,
         "bodyFatPercent": null
@@ -12880,7 +12896,7 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと7,825歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
@@ -12889,13 +12905,69 @@
           "weightKg": null,
           "bodyFatPercent": null,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": -152
+          "steps": -2657,
+          "activeEnergyKcal": -112
         },
         "sevenDay": {
           "sleepHours": 7.31,
-          "steps": 5061,
-          "activeEnergyKcal": 301,
+          "steps": 4363,
+          "activeEnergyKcal": 309,
+          "weightKg": 83.7,
+          "bodyFatPercent": 28.35
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "status": "body_only",
+      "bodyCompositionDate": "2026-12-10",
+      "readiness": null,
+      "missing": [],
+      "metrics": {
+        "sleepHours": null,
+        "steps": 150,
+        "activeEnergyKcal": 3,
+        "weightKg": null,
+        "bodyMassIndex": null,
+        "bodyFatPercent": null
+      },
+      "average7": {
+        "sleepHours": null,
+        "steps": null,
+        "activeEnergyKcal": null,
+        "weightKg": null,
+        "bodyFatPercent": null
+      },
+      "diffFromAverage7": {
+        "sleepHours": null,
+        "steps": null,
+        "activeEnergyKcal": null,
+        "weightKg": null,
+        "bodyFatPercent": null
+      },
+      "goal": {
+        "weightTargetKg": 62,
+        "kgToTarget": null
+      },
+      "coaching": {
+        "topPriority": "未取得データを確認",
+        "actions": [
+          "歩数はあと7,850歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
+          "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
+          "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
+        ],
+        "deltas": {
+          "weightKg": null,
+          "bodyFatPercent": null,
+          "sleepHours": null,
+          "steps": -25,
+          "activeEnergyKcal": -59
+        },
+        "sevenDay": {
+          "sleepHours": 8.38,
+          "steps": 3968,
+          "activeEnergyKcal": 251,
           "weightKg": 83.7,
           "bodyFatPercent": 28.35
         }
