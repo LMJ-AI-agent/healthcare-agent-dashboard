@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T03:00:19.980Z",
-  "recordCount": 193,
+  "generatedAt": "2026-12-11T03:00:20.833Z",
+  "recordCount": 194,
   "goals": {
     "weightKg": 62,
     "deadline": "2028-07-22",
@@ -12870,7 +12870,7 @@
       "metrics": {
         "sleepHours": null,
         "steps": 175,
-        "activeEnergyKcal": 62,
+        "activeEnergyKcal": 83,
         "weightKg": null,
         "bodyMassIndex": null,
         "bodyFatPercent": null
@@ -12906,12 +12906,12 @@
           "bodyFatPercent": null,
           "sleepHours": null,
           "steps": -2657,
-          "activeEnergyKcal": -112
+          "activeEnergyKcal": -91
         },
         "sevenDay": {
           "sleepHours": 7.31,
           "steps": 4363,
-          "activeEnergyKcal": 309,
+          "activeEnergyKcal": 312,
           "weightKg": 83.7,
           "bodyFatPercent": 28.35
         }
@@ -12919,14 +12919,84 @@
     },
     {
       "date": "2026-12-10",
+      "status": "not_ready",
+      "bodyCompositionDate": "2026-12-11",
+      "readiness": {
+        "ready": false,
+        "checks": {
+          "healthData": true,
+          "sleepData": true,
+          "bodyComposition": false,
+          "ringConnInHealthData": true
+        },
+        "missing": [
+          "bodyComposition"
+        ],
+        "warnings": []
+      },
+      "missing": [
+        "bodyComposition"
+      ],
+      "metrics": {
+        "sleepHours": 8.125,
+        "steps": 1550,
+        "activeEnergyKcal": 377,
+        "weightKg": null,
+        "bodyMassIndex": null,
+        "bodyFatPercent": null
+      },
+      "average7": {
+        "sleepHours": null,
+        "steps": null,
+        "activeEnergyKcal": null,
+        "weightKg": null,
+        "bodyFatPercent": null
+      },
+      "diffFromAverage7": {
+        "sleepHours": null,
+        "steps": null,
+        "activeEnergyKcal": null,
+        "weightKg": null,
+        "bodyFatPercent": null
+      },
+      "goal": {
+        "weightTargetKg": 62,
+        "kgToTarget": null
+      },
+      "coaching": {
+        "topPriority": "活動量を戻す",
+        "actions": [
+          "歩数はあと6,450歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "筋トレは週3回ペースを維持。今日は下半身・背中・体幹のどれかを20分だけ実行する。",
+          "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
+          "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
+        ],
+        "deltas": {
+          "weightKg": null,
+          "bodyFatPercent": null,
+          "sleepHours": null,
+          "steps": 1375,
+          "activeEnergyKcal": 294
+        },
+        "sevenDay": {
+          "sleepHours": 8.29,
+          "steps": 4168,
+          "activeEnergyKcal": 308,
+          "weightKg": 83.7,
+          "bodyFatPercent": 28.35
+        }
+      }
+    },
+    {
+      "date": "2026-12-11",
       "status": "body_only",
-      "bodyCompositionDate": "2026-12-10",
+      "bodyCompositionDate": "2026-12-11",
       "readiness": null,
       "missing": [],
       "metrics": {
         "sleepHours": null,
-        "steps": 150,
-        "activeEnergyKcal": 3,
+        "steps": 611,
+        "activeEnergyKcal": 104,
         "weightKg": null,
         "bodyMassIndex": null,
         "bodyFatPercent": null
@@ -12952,7 +13022,7 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数はあと7,850歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと7,389歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
@@ -12961,15 +13031,15 @@
           "weightKg": null,
           "bodyFatPercent": null,
           "sleepHours": null,
-          "steps": -25,
-          "activeEnergyKcal": -59
+          "steps": -939,
+          "activeEnergyKcal": -273
         },
         "sevenDay": {
-          "sleepHours": 8.38,
-          "steps": 3968,
-          "activeEnergyKcal": 251,
-          "weightKg": 83.7,
-          "bodyFatPercent": 28.35
+          "sleepHours": 7.94,
+          "steps": 3951,
+          "activeEnergyKcal": 272,
+          "weightKg": 83.73,
+          "bodyFatPercent": 28.37
         }
       }
     }
