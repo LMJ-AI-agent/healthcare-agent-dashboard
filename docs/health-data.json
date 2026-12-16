@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T03:00:03.872Z",
-  "recordCount": 187,
+  "generatedAt": "2026-12-16T03:00:17.748Z",
+  "recordCount": 199,
   "goals": {
     "weightKg": 62,
     "deadline": "2028-07-22",
@@ -13,18 +13,18 @@
   },
   "records": [
     {
-      "date": "2026-06-07",
-      "status": "posted_or_generated",
+      "date": "2026-06-01",
+      "status": "unknown",
       "bodyCompositionDate": null,
       "readiness": null,
       "missing": [],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
-        "weightKg": null,
-        "bodyMassIndex": null,
-        "bodyFatPercent": null
+        "steps": 7174,
+        "activeEnergyKcal": 223,
+        "weightKg": 80,
+        "bodyMassIndex": 30.5,
+        "bodyFatPercent": 27.1
       },
       "average7": {
         "sleepHours": null,
@@ -47,10 +47,10 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと826歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
-          "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
+          "79.0kgまであと18.0kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
           "weightKg": null,
@@ -61,10 +61,346 @@
         },
         "sevenDay": {
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null,
-          "weightKg": null,
-          "bodyFatPercent": null
+          "steps": 7174,
+          "activeEnergyKcal": 223,
+          "weightKg": 80,
+          "bodyFatPercent": 27.1
+        }
+      }
+    },
+    {
+      "date": "2026-06-02",
+      "status": "unknown",
+      "bodyCompositionDate": null,
+      "readiness": null,
+      "missing": [],
+      "metrics": {
+        "sleepHours": null,
+        "steps": 1748,
+        "activeEnergyKcal": 39,
+        "weightKg": 80.2,
+        "bodyMassIndex": 30.6,
+        "bodyFatPercent": 28
+      },
+      "average7": {
+        "sleepHours": null,
+        "steps": null,
+        "activeEnergyKcal": null,
+        "weightKg": null,
+        "bodyFatPercent": null
+      },
+      "diffFromAverage7": {
+        "sleepHours": null,
+        "steps": null,
+        "activeEnergyKcal": null,
+        "weightKg": null,
+        "bodyFatPercent": null
+      },
+      "goal": {
+        "weightTargetKg": 62,
+        "kgToTarget": null
+      },
+      "coaching": {
+        "topPriority": "未取得データを確認",
+        "actions": [
+          "歩数はあと6,252歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
+          "体脂肪率は高め。主食を抜くより、毎食たんぱく質を先に食べて間食を1回減らす。",
+          "79.0kgまであと18.2kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
+        ],
+        "deltas": {
+          "weightKg": 0.2,
+          "bodyFatPercent": 0.9,
+          "sleepHours": null,
+          "steps": -5426,
+          "activeEnergyKcal": -184
+        },
+        "sevenDay": {
+          "sleepHours": null,
+          "steps": 4461,
+          "activeEnergyKcal": 131,
+          "weightKg": 80.1,
+          "bodyFatPercent": 27.55
+        }
+      }
+    },
+    {
+      "date": "2026-06-03",
+      "status": "unknown",
+      "bodyCompositionDate": null,
+      "readiness": null,
+      "missing": [],
+      "metrics": {
+        "sleepHours": null,
+        "steps": 4844,
+        "activeEnergyKcal": 252,
+        "weightKg": 80,
+        "bodyMassIndex": 30.5,
+        "bodyFatPercent": 26.9
+      },
+      "average7": {
+        "sleepHours": null,
+        "steps": null,
+        "activeEnergyKcal": null,
+        "weightKg": null,
+        "bodyFatPercent": null
+      },
+      "diffFromAverage7": {
+        "sleepHours": null,
+        "steps": null,
+        "activeEnergyKcal": null,
+        "weightKg": null,
+        "bodyFatPercent": null
+      },
+      "goal": {
+        "weightTargetKg": 62,
+        "kgToTarget": null
+      },
+      "coaching": {
+        "topPriority": "未取得データを確認",
+        "actions": [
+          "歩数はあと3,156歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
+          "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
+          "79.0kgまであと18.0kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
+        ],
+        "deltas": {
+          "weightKg": -0.2,
+          "bodyFatPercent": -1.1,
+          "sleepHours": null,
+          "steps": 3096,
+          "activeEnergyKcal": 213
+        },
+        "sevenDay": {
+          "sleepHours": null,
+          "steps": 4589,
+          "activeEnergyKcal": 171,
+          "weightKg": 80.07,
+          "bodyFatPercent": 27.33
+        }
+      }
+    },
+    {
+      "date": "2026-06-04",
+      "status": "unknown",
+      "bodyCompositionDate": null,
+      "readiness": null,
+      "missing": [],
+      "metrics": {
+        "sleepHours": null,
+        "steps": 2364,
+        "activeEnergyKcal": 348,
+        "weightKg": 80.2,
+        "bodyMassIndex": 30.5,
+        "bodyFatPercent": 28.2
+      },
+      "average7": {
+        "sleepHours": null,
+        "steps": null,
+        "activeEnergyKcal": null,
+        "weightKg": null,
+        "bodyFatPercent": null
+      },
+      "diffFromAverage7": {
+        "sleepHours": null,
+        "steps": null,
+        "activeEnergyKcal": null,
+        "weightKg": null,
+        "bodyFatPercent": null
+      },
+      "goal": {
+        "weightTargetKg": 62,
+        "kgToTarget": null
+      },
+      "coaching": {
+        "topPriority": "未取得データを確認",
+        "actions": [
+          "歩数はあと5,636歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
+          "体脂肪率は高め。主食を抜くより、毎食たんぱく質を先に食べて間食を1回減らす。",
+          "79.0kgまであと18.2kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
+        ],
+        "deltas": {
+          "weightKg": 0.2,
+          "bodyFatPercent": 1.3,
+          "sleepHours": null,
+          "steps": -2480,
+          "activeEnergyKcal": 96
+        },
+        "sevenDay": {
+          "sleepHours": null,
+          "steps": 4033,
+          "activeEnergyKcal": 216,
+          "weightKg": 80.1,
+          "bodyFatPercent": 27.55
+        }
+      }
+    },
+    {
+      "date": "2026-06-05",
+      "status": "unknown",
+      "bodyCompositionDate": null,
+      "readiness": null,
+      "missing": [],
+      "metrics": {
+        "sleepHours": null,
+        "steps": 2752,
+        "activeEnergyKcal": 342,
+        "weightKg": 79.9,
+        "bodyMassIndex": 30.5,
+        "bodyFatPercent": 26.8
+      },
+      "average7": {
+        "sleepHours": null,
+        "steps": null,
+        "activeEnergyKcal": null,
+        "weightKg": null,
+        "bodyFatPercent": null
+      },
+      "diffFromAverage7": {
+        "sleepHours": null,
+        "steps": null,
+        "activeEnergyKcal": null,
+        "weightKg": null,
+        "bodyFatPercent": null
+      },
+      "goal": {
+        "weightTargetKg": 62,
+        "kgToTarget": null
+      },
+      "coaching": {
+        "topPriority": "未取得データを確認",
+        "actions": [
+          "歩数はあと5,248歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
+          "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
+          "79.0kgまであと17.9kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
+        ],
+        "deltas": {
+          "weightKg": -0.3,
+          "bodyFatPercent": -1.4,
+          "sleepHours": null,
+          "steps": 388,
+          "activeEnergyKcal": -6
+        },
+        "sevenDay": {
+          "sleepHours": null,
+          "steps": 3776,
+          "activeEnergyKcal": 241,
+          "weightKg": 80.06,
+          "bodyFatPercent": 27.4
+        }
+      }
+    },
+    {
+      "date": "2026-06-06",
+      "status": "unknown",
+      "bodyCompositionDate": null,
+      "readiness": null,
+      "missing": [],
+      "metrics": {
+        "sleepHours": null,
+        "steps": 3567,
+        "activeEnergyKcal": 472,
+        "weightKg": 80.6,
+        "bodyMassIndex": 30.7,
+        "bodyFatPercent": 27.2
+      },
+      "average7": {
+        "sleepHours": null,
+        "steps": null,
+        "activeEnergyKcal": null,
+        "weightKg": null,
+        "bodyFatPercent": null
+      },
+      "diffFromAverage7": {
+        "sleepHours": null,
+        "steps": null,
+        "activeEnergyKcal": null,
+        "weightKg": null,
+        "bodyFatPercent": null
+      },
+      "goal": {
+        "weightTargetKg": 62,
+        "kgToTarget": null
+      },
+      "coaching": {
+        "topPriority": "未取得データを確認",
+        "actions": [
+          "歩数はあと4,433歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
+          "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
+          "79.0kgまであと18.6kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
+        ],
+        "deltas": {
+          "weightKg": 0.7,
+          "bodyFatPercent": 0.4,
+          "sleepHours": null,
+          "steps": 815,
+          "activeEnergyKcal": 130
+        },
+        "sevenDay": {
+          "sleepHours": null,
+          "steps": 3742,
+          "activeEnergyKcal": 279,
+          "weightKg": 80.15,
+          "bodyFatPercent": 27.37
+        }
+      }
+    },
+    {
+      "date": "2026-06-07",
+      "status": "posted_or_generated",
+      "bodyCompositionDate": null,
+      "readiness": null,
+      "missing": [],
+      "metrics": {
+        "sleepHours": null,
+        "steps": 4658,
+        "activeEnergyKcal": 260,
+        "weightKg": 80.8,
+        "bodyMassIndex": 30.8,
+        "bodyFatPercent": 27.1
+      },
+      "average7": {
+        "sleepHours": null,
+        "steps": null,
+        "activeEnergyKcal": null,
+        "weightKg": null,
+        "bodyFatPercent": null
+      },
+      "diffFromAverage7": {
+        "sleepHours": null,
+        "steps": null,
+        "activeEnergyKcal": null,
+        "weightKg": null,
+        "bodyFatPercent": null
+      },
+      "goal": {
+        "weightTargetKg": 62,
+        "kgToTarget": null
+      },
+      "coaching": {
+        "topPriority": "未取得データを確認",
+        "actions": [
+          "歩数はあと3,342歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
+          "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
+          "79.0kgまであと18.8kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
+        ],
+        "deltas": {
+          "weightKg": 0.2,
+          "bodyFatPercent": -0.1,
+          "sleepHours": null,
+          "steps": 1091,
+          "activeEnergyKcal": -212
+        },
+        "sevenDay": {
+          "sleepHours": null,
+          "steps": 3872,
+          "activeEnergyKcal": 277,
+          "weightKg": 80.24,
+          "bodyFatPercent": 27.33
         }
       }
     },
@@ -76,11 +412,11 @@
       "missing": [],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
-        "weightKg": null,
-        "bodyMassIndex": null,
-        "bodyFatPercent": null
+        "steps": 11536,
+        "activeEnergyKcal": 643,
+        "weightKg": 82,
+        "bodyMassIndex": 31.2,
+        "bodyFatPercent": 28.5
       },
       "average7": {
         "sleepHours": null,
@@ -103,24 +439,24 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数は基準クリア。今日は追加で追い込みすぎず、食事と筋トレの質を優先する。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
-          "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
-          "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
+          "体脂肪率は高め。主食を抜くより、毎食たんぱく質を先に食べて間食を1回減らす。",
+          "79.0kgまであと20.0kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
-          "weightKg": null,
-          "bodyFatPercent": null,
+          "weightKg": 1.2,
+          "bodyFatPercent": 1.4,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 6878,
+          "activeEnergyKcal": 383
         },
         "sevenDay": {
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null,
-          "weightKg": null,
-          "bodyFatPercent": null
+          "steps": 4496,
+          "activeEnergyKcal": 337,
+          "weightKg": 80.53,
+          "bodyFatPercent": 27.53
         }
       }
     },
@@ -132,11 +468,11 @@
       "missing": [],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
-        "weightKg": null,
-        "bodyMassIndex": null,
-        "bodyFatPercent": null
+        "steps": 4374,
+        "activeEnergyKcal": 436,
+        "weightKg": 81.6,
+        "bodyMassIndex": 31.1,
+        "bodyFatPercent": 28.4
       },
       "average7": {
         "sleepHours": null,
@@ -159,24 +495,24 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと3,626歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
-          "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
-          "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
+          "体脂肪率は高め。主食を抜くより、毎食たんぱく質を先に食べて間食を1回減らす。",
+          "79.0kgまであと19.6kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
-          "weightKg": null,
-          "bodyFatPercent": null,
+          "weightKg": -0.4,
+          "bodyFatPercent": -0.1,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -7162,
+          "activeEnergyKcal": -207
         },
         "sevenDay": {
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null,
-          "weightKg": null,
-          "bodyFatPercent": null
+          "steps": 4871,
+          "activeEnergyKcal": 393,
+          "weightKg": 80.73,
+          "bodyFatPercent": 27.59
         }
       }
     },
@@ -188,11 +524,11 @@
       "missing": [],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
-        "weightKg": null,
-        "bodyMassIndex": null,
-        "bodyFatPercent": null
+        "steps": 4471,
+        "activeEnergyKcal": 499,
+        "weightKg": 81.5,
+        "bodyMassIndex": 31,
+        "bodyFatPercent": 28.1
       },
       "average7": {
         "sleepHours": null,
@@ -215,24 +551,24 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと3,529歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
-          "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
-          "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
+          "体脂肪率は高め。主食を抜くより、毎食たんぱく質を先に食べて間食を1回減らす。",
+          "79.0kgまであと19.5kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
-          "weightKg": null,
-          "bodyFatPercent": null,
+          "weightKg": -0.1,
+          "bodyFatPercent": -0.3,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 97,
+          "activeEnergyKcal": 63
         },
         "sevenDay": {
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null,
-          "weightKg": null,
-          "bodyFatPercent": null
+          "steps": 4817,
+          "activeEnergyKcal": 429,
+          "weightKg": 80.94,
+          "bodyFatPercent": 27.76
         }
       }
     },
@@ -247,7 +583,7 @@
         "steps": 6814,
         "activeEnergyKcal": 543,
         "weightKg": 80.7,
-        "bodyMassIndex": null,
+        "bodyMassIndex": 30.8,
         "bodyFatPercent": 27.9
       },
       "average7": {
@@ -277,18 +613,18 @@
           "79.0kgまであと18.7kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
-          "weightKg": null,
-          "bodyFatPercent": null,
+          "weightKg": -0.8,
+          "bodyFatPercent": -0.2,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 2343,
+          "activeEnergyKcal": 44
         },
         "sevenDay": {
           "sleepHours": 4.58,
-          "steps": 6814,
-          "activeEnergyKcal": 543,
-          "weightKg": 80.7,
-          "bodyFatPercent": 27.9
+          "steps": 5453,
+          "activeEnergyKcal": 456,
+          "weightKg": 81.01,
+          "bodyFatPercent": 27.71
         }
       }
     },
@@ -303,7 +639,7 @@
         "steps": 2340.5,
         "activeEnergyKcal": 337,
         "weightKg": 80.7,
-        "bodyMassIndex": null,
+        "bodyMassIndex": 30.7,
         "bodyFatPercent": 28.1
       },
       "average7": {
@@ -341,10 +677,10 @@
         },
         "sevenDay": {
           "sleepHours": 6.88,
-          "steps": 4577,
-          "activeEnergyKcal": 440,
-          "weightKg": 80.7,
-          "bodyFatPercent": 28
+          "steps": 5394,
+          "activeEnergyKcal": 456,
+          "weightKg": 81.13,
+          "bodyFatPercent": 27.9
         }
       }
     },
@@ -397,10 +733,10 @@
         },
         "sevenDay": {
           "sleepHours": 7.13,
-          "steps": 6979,
-          "activeEnergyKcal": 556,
-          "weightKg": 80.7,
-          "bodyFatPercent": 28
+          "steps": 6568,
+          "activeEnergyKcal": 501,
+          "weightKg": 81.22,
+          "bodyFatPercent": 28.02
         }
       }
     },
@@ -453,10 +789,10 @@
         },
         "sevenDay": {
           "sleepHours": 6.43,
-          "steps": 7051,
-          "activeEnergyKcal": 523,
-          "weightKg": 80.8,
-          "bodyFatPercent": 28.23
+          "steps": 6941,
+          "activeEnergyKcal": 524,
+          "weightKg": 81.25,
+          "bodyFatPercent": 28.28
         }
       }
     },
@@ -509,10 +845,10 @@
         },
         "sevenDay": {
           "sleepHours": 6.43,
-          "steps": 6443,
-          "activeEnergyKcal": 497,
-          "weightKg": 81.05,
-          "bodyFatPercent": 27.98
+          "steps": 5866,
+          "activeEnergyKcal": 489,
+          "weightKg": 81.22,
+          "bodyFatPercent": 28.07
         }
       }
     },
@@ -565,10 +901,10 @@
         },
         "sevenDay": {
           "sleepHours": 6.43,
-          "steps": 7055,
-          "activeEnergyKcal": 486,
-          "weightKg": 81.22,
-          "bodyFatPercent": 28.02
+          "steps": 6686,
+          "activeEnergyKcal": 487,
+          "weightKg": 81.27,
+          "bodyFatPercent": 28.03
         }
       }
     },
@@ -817,8 +1153,8 @@
       "missing": [],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 10759,
+        "activeEnergyKcal": 510,
         "weightKg": 80.8,
         "bodyMassIndex": 30.8,
         "bodyFatPercent": 27.9
@@ -844,7 +1180,7 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数は基準クリア。今日は追加で追い込みすぎず、食事と筋トレの質を優先する。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kgまであと18.8kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
@@ -853,13 +1189,13 @@
           "weightKg": 0,
           "bodyFatPercent": 0,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 6551.5,
+          "activeEnergyKcal": -83
         },
         "sevenDay": {
           "sleepHours": 4.25,
-          "steps": 5427,
-          "activeEnergyKcal": 476,
+          "steps": 6189,
+          "activeEnergyKcal": 481,
           "weightKg": 80.87,
           "bodyFatPercent": 27.2
         }
@@ -873,8 +1209,8 @@
       "missing": [],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 3104,
+        "activeEnergyKcal": 491,
         "weightKg": 81.7,
         "bodyMassIndex": 31.1,
         "bodyFatPercent": 27.6
@@ -900,7 +1236,7 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと4,896歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kgまであと19.7kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
@@ -909,13 +1245,13 @@
           "weightKg": 0.9,
           "bodyFatPercent": -0.3,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -7655,
+          "activeEnergyKcal": -19
         },
         "sevenDay": {
           "sleepHours": 4.25,
-          "steps": 5710,
-          "activeEnergyKcal": 492,
+          "steps": 6059,
+          "activeEnergyKcal": 494,
           "weightKg": 80.86,
           "bodyFatPercent": 27.26
         }
@@ -929,8 +1265,8 @@
       "missing": [],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 4899,
+        "activeEnergyKcal": 661,
         "weightKg": 82.2,
         "bodyMassIndex": 31.3,
         "bodyFatPercent": 27.2
@@ -956,7 +1292,7 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと3,101歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kgまであと20.2kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
@@ -965,13 +1301,13 @@
           "weightKg": 0.5,
           "bodyFatPercent": -0.4,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 1795,
+          "activeEnergyKcal": 170
         },
         "sevenDay": {
           "sleepHours": 4.25,
-          "steps": 4610,
-          "activeEnergyKcal": 508,
+          "steps": 5314,
+          "activeEnergyKcal": 528,
           "weightKg": 80.9,
           "bodyFatPercent": 27.11
         }
@@ -985,8 +1321,8 @@
       "missing": [],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 10776,
+        "activeEnergyKcal": 623,
         "weightKg": 81,
         "bodyMassIndex": 30.9,
         "bodyFatPercent": 27.6
@@ -1012,7 +1348,7 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数は基準クリア。今日は追加で追い込みすぎず、食事と筋トレの質を優先する。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kgまであと19.0kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
@@ -1021,13 +1357,13 @@
           "weightKg": -1.2,
           "bodyFatPercent": 0.4,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 5877,
+          "activeEnergyKcal": -38
         },
         "sevenDay": {
           "sleepHours": 4.25,
-          "steps": 4698,
-          "activeEnergyKcal": 546,
+          "steps": 6233,
+          "activeEnergyKcal": 560,
           "weightKg": 81.01,
           "bodyFatPercent": 27.26
         }
@@ -1086,13 +1422,13 @@
           "weightKg": 0.9,
           "bodyFatPercent": -2.2,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -2154.5,
+          "activeEnergyKcal": -53
         },
         "sevenDay": {
           "sleepHours": 4.42,
-          "steps": 5841,
-          "activeEnergyKcal": 534,
+          "steps": 6723,
+          "activeEnergyKcal": 555,
           "weightKg": 81.24,
           "bodyFatPercent": 27.13
         }
@@ -1121,11 +1457,11 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
-        "weightKg": null,
-        "bodyMassIndex": null,
-        "bodyFatPercent": null
+        "steps": 1819,
+        "activeEnergyKcal": 430,
+        "weightKg": 81.9,
+        "bodyMassIndex": 31.2,
+        "bodyFatPercent": 25.4
       },
       "average7": {
         "sleepHours": null,
@@ -1148,24 +1484,24 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと6,181歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
-          "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
+          "79.0kgまであと19.9kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
-          "weightKg": null,
-          "bodyFatPercent": null,
+          "weightKg": 0,
+          "bodyFatPercent": 0,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -6802.5,
+          "activeEnergyKcal": -140
         },
         "sevenDay": {
           "sleepHours": 4.42,
-          "steps": 6415,
-          "activeEnergyKcal": 582,
-          "weightKg": 81.4,
-          "bodyFatPercent": 27.27
+          "steps": 6312,
+          "activeEnergyKcal": 554,
+          "weightKg": 81.47,
+          "bodyFatPercent": 27
         }
       }
     },
@@ -1221,16 +1557,16 @@
         "deltas": {
           "weightKg": -0.2,
           "bodyFatPercent": 2.1,
-          "sleepHours": 3.83,
-          "steps": -5045.5,
-          "activeEnergyKcal": -304
+          "sleepHours": null,
+          "steps": 1757,
+          "activeEnergyKcal": -164
         },
         "sevenDay": {
           "sleepHours": 6.33,
-          "steps": 6099,
-          "activeEnergyKcal": 418,
-          "weightKg": 81.55,
-          "bodyFatPercent": 27.2
+          "steps": 6222,
+          "activeEnergyKcal": 507,
+          "weightKg": 81.6,
+          "bodyFatPercent": 26.94
         }
       }
     },
@@ -1255,11 +1591,11 @@
       ],
       "metrics": {
         "sleepHours": 4.666666666666667,
-        "steps": null,
-        "activeEnergyKcal": null,
-        "weightKg": null,
-        "bodyMassIndex": null,
-        "bodyFatPercent": null
+        "steps": 2497,
+        "activeEnergyKcal": 223,
+        "weightKg": 81.7,
+        "bodyMassIndex": 31.1,
+        "bodyFatPercent": 27.5
       },
       "average7": {
         "sleepHours": null,
@@ -1280,26 +1616,26 @@
         "kgToTarget": null
       },
       "coaching": {
-        "topPriority": "未取得データを確認",
+        "topPriority": "回復を守りながら減量",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと5,503歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠が短いので、筋トレはフォーム重視で各種目2セットまで。夜は就寝前30分のスマホ時間を削る。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
-          "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
+          "79.0kgまであと19.7kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
-          "weightKg": null,
-          "bodyFatPercent": null,
+          "weightKg": 0,
+          "bodyFatPercent": 0,
           "sleepHours": -3.58,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -1079,
+          "activeEnergyKcal": -43
         },
         "sevenDay": {
           "sleepHours": 5.78,
-          "steps": 6099,
-          "activeEnergyKcal": 418,
-          "weightKg": 81.7,
-          "bodyFatPercent": 27.06
+          "steps": 5042,
+          "activeEnergyKcal": 466,
+          "weightKg": 81.73,
+          "bodyFatPercent": 26.89
         }
       }
     },
@@ -1353,18 +1689,18 @@
           "79.0kgまであと19.2kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
-          "weightKg": null,
-          "bodyFatPercent": null,
+          "weightKg": -0.5,
+          "bodyFatPercent": 0.7,
           "sleepHours": 1.46,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 3441,
+          "activeEnergyKcal": 228
         },
         "sevenDay": {
           "sleepHours": 5.86,
-          "steps": 6045,
-          "activeEnergyKcal": 429,
-          "weightKg": 81.6,
-          "bodyFatPercent": 27.18
+          "steps": 5447,
+          "activeEnergyKcal": 461,
+          "weightKg": 81.66,
+          "bodyFatPercent": 26.97
         }
       }
     },
@@ -1391,11 +1727,11 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
-        "weightKg": null,
-        "bodyMassIndex": null,
-        "bodyFatPercent": null
+        "steps": 9143,
+        "activeEnergyKcal": 592,
+        "weightKg": 81.2,
+        "bodyMassIndex": 30.9,
+        "bodyFatPercent": 28.2
       },
       "average7": {
         "sleepHours": null,
@@ -1418,24 +1754,24 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数は基準クリア。今日は追加で追い込みすぎず、食事と筋トレの質を優先する。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
-          "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
-          "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
+          "体脂肪率は高め。主食を抜くより、毎食たんぱく質を先に食べて間食を1回減らす。",
+          "79.0kgまであと19.2kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
-          "weightKg": null,
-          "bodyFatPercent": null,
+          "weightKg": 0,
+          "bodyFatPercent": 0,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 3205,
+          "activeEnergyKcal": 141
         },
         "sevenDay": {
           "sleepHours": 5.86,
-          "steps": 6045,
-          "activeEnergyKcal": 429,
-          "weightKg": 81.45,
-          "bodyFatPercent": 27.18
+          "steps": 6053,
+          "activeEnergyKcal": 451,
+          "weightKg": 81.51,
+          "bodyFatPercent": 27.11
         }
       }
     },
@@ -1460,8 +1796,8 @@
       ],
       "metrics": {
         "sleepHours": 3.4166666666666665,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 5657,
+        "activeEnergyKcal": 410,
         "weightKg": null,
         "bodyMassIndex": null,
         "bodyFatPercent": null
@@ -1485,9 +1821,9 @@
         "kgToTarget": null
       },
       "coaching": {
-        "topPriority": "未取得データを確認",
+        "topPriority": "回復を守りながら減量",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと2,343歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠が短いので、筋トレはフォーム重視で各種目2セットまで。夜は就寝前30分のスマホ時間を削る。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
@@ -1495,14 +1831,14 @@
         "deltas": {
           "weightKg": null,
           "bodyFatPercent": null,
-          "sleepHours": -2.71,
-          "steps": null,
-          "activeEnergyKcal": null
+          "sleepHours": null,
+          "steps": -3486,
+          "activeEnergyKcal": -182
         },
         "sevenDay": {
           "sleepHours": 5.38,
-          "steps": 6045,
-          "activeEnergyKcal": 429,
+          "steps": 5322,
+          "activeEnergyKcal": 420,
           "weightKg": 81.6,
           "bodyFatPercent": 27.03
         }
@@ -1529,8 +1865,8 @@
       ],
       "metrics": {
         "sleepHours": 5.666666666666667,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 2437,
+        "activeEnergyKcal": 380,
         "weightKg": null,
         "bodyMassIndex": null,
         "bodyFatPercent": null
@@ -1554,9 +1890,9 @@
         "kgToTarget": null
       },
       "coaching": {
-        "topPriority": "未取得データを確認",
+        "topPriority": "回復を守りながら減量",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと5,563歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠が短いので、筋トレはフォーム重視で各種目2セットまで。夜は就寝前30分のスマホ時間を削る。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
@@ -1565,15 +1901,15 @@
           "weightKg": null,
           "bodyFatPercent": null,
           "sleepHours": 2.25,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -3220,
+          "activeEnergyKcal": -30
         },
         "sevenDay": {
           "sleepHours": 5.63,
-          "steps": 4757,
-          "activeEnergyKcal": 359,
-          "weightKg": 81.45,
-          "bodyFatPercent": 27.85
+          "steps": 4438,
+          "activeEnergyKcal": 393,
+          "weightKg": 81.54,
+          "bodyFatPercent": 27.36
         }
       }
     },
@@ -1630,15 +1966,15 @@
           "weightKg": null,
           "bodyFatPercent": null,
           "sleepHours": 4.25,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 47.5,
+          "activeEnergyKcal": -35
         },
         "sevenDay": {
           "sleepHours": 6.34,
-          "steps": 4000,
-          "activeEnergyKcal": 354,
-          "weightKg": 81.2,
-          "bodyFatPercent": 27.6
+          "steps": 4533,
+          "activeEnergyKcal": 381,
+          "weightKg": 81.3,
+          "bodyFatPercent": 27.7
         }
       }
     },
@@ -1663,8 +1999,8 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 4449,
+        "activeEnergyKcal": 214,
         "weightKg": 82,
         "bodyMassIndex": 31.2,
         "bodyFatPercent": 27.5
@@ -1690,7 +2026,7 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと3,551歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kgまであと20.0kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
@@ -1699,15 +2035,15 @@
           "weightKg": 1.3,
           "bodyFatPercent": 0.4,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 1964.5,
+          "activeEnergyKcal": -131
         },
         "sevenDay": {
           "sleepHours": 5.96,
-          "steps": 4211,
-          "activeEnergyKcal": 398,
-          "weightKg": 81.3,
-          "bodyFatPercent": 27.6
+          "steps": 4658,
+          "activeEnergyKcal": 374,
+          "weightKg": 81.36,
+          "bodyFatPercent": 27.7
         }
       }
     },
@@ -1732,8 +2068,8 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 5901,
+        "activeEnergyKcal": 294,
         "weightKg": 81.2,
         "bodyMassIndex": 30.9,
         "bodyFatPercent": 27.1
@@ -1759,7 +2095,7 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと2,099歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kgまであと19.2kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
@@ -1768,15 +2104,15 @@
           "weightKg": -0.8,
           "bodyFatPercent": -0.4,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 1452,
+          "activeEnergyKcal": 80
         },
         "sevenDay": {
           "sleepHours": 6.28,
-          "steps": 4211,
-          "activeEnergyKcal": 398,
-          "weightKg": 81.28,
-          "bodyFatPercent": 27.48
+          "steps": 5144,
+          "activeEnergyKcal": 384,
+          "weightKg": 81.26,
+          "bodyFatPercent": 27.62
         }
       }
     },
@@ -1837,15 +2173,15 @@
           "weightKg": 0.1,
           "bodyFatPercent": -0.5,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -1404,
+          "activeEnergyKcal": 47
         },
         "sevenDay": {
           "sleepHours": 6.33,
-          "steps": 3491,
-          "activeEnergyKcal": 343,
-          "weightKg": 81.3,
-          "bodyFatPercent": 27.08
+          "steps": 4938,
+          "activeEnergyKcal": 368,
+          "weightKg": 81.28,
+          "bodyFatPercent": 27.3
         }
       }
     },
@@ -1908,8 +2244,8 @@
         },
         "sevenDay": {
           "sleepHours": 5.92,
-          "steps": 3300,
-          "activeEnergyKcal": 331,
+          "steps": 4049,
+          "activeEnergyKcal": 327,
           "weightKg": 81.26,
           "bodyFatPercent": 27.28
         }
@@ -1937,11 +2273,11 @@
       ],
       "metrics": {
         "sleepHours": 1.5833333333333335,
-        "steps": null,
-        "activeEnergyKcal": null,
-        "weightKg": null,
-        "bodyMassIndex": null,
-        "bodyFatPercent": null
+        "steps": 6223,
+        "activeEnergyKcal": 447,
+        "weightKg": 81.1,
+        "bodyMassIndex": 30.9,
+        "bodyFatPercent": 28.1
       },
       "average7": {
         "sleepHours": null,
@@ -1962,26 +2298,26 @@
         "kgToTarget": null
       },
       "coaching": {
-        "topPriority": "未取得データを確認",
+        "topPriority": "回復を守りながら減量",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと1,777歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠が短いので、筋トレはフォーム重視で各種目2セットまで。夜は就寝前30分のスマホ時間を削る。",
-          "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
-          "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
+          "体脂肪率は高め。主食を抜くより、毎食たんぱく質を先に食べて間食を1回減らす。",
+          "79.0kgまであと19.1kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
-          "weightKg": null,
-          "bodyFatPercent": null,
+          "weightKg": 0,
+          "bodyFatPercent": 0,
           "sleepHours": -3.08,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 3306,
+          "activeEnergyKcal": 141
         },
         "sevenDay": {
           "sleepHours": 5.46,
-          "steps": 3300,
-          "activeEnergyKcal": 331,
-          "weightKg": 81.26,
-          "bodyFatPercent": 27.28
+          "steps": 4130,
+          "activeEnergyKcal": 332,
+          "weightKg": 81.23,
+          "bodyFatPercent": 27.42
         }
       }
     },
@@ -2009,8 +2345,8 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 8650,
+        "activeEnergyKcal": 498,
         "weightKg": null,
         "bodyMassIndex": null,
         "bodyFatPercent": null
@@ -2036,7 +2372,7 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数は基準クリア。今日は追加で追い込みすぎず、食事と筋トレの質を優先する。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
@@ -2045,15 +2381,15 @@
           "weightKg": null,
           "bodyFatPercent": null,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 2427,
+          "activeEnergyKcal": 51
         },
         "sevenDay": {
           "sleepHours": 5.39,
-          "steps": 3300,
-          "activeEnergyKcal": 331,
-          "weightKg": 81.26,
-          "bodyFatPercent": 27.28
+          "steps": 5017,
+          "activeEnergyKcal": 349,
+          "weightKg": 81.23,
+          "bodyFatPercent": 27.42
         }
       }
     },
@@ -2079,8 +2415,8 @@
       ],
       "metrics": {
         "sleepHours": 5.166666666666667,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 13939,
+        "activeEnergyKcal": 593,
         "weightKg": null,
         "bodyMassIndex": null,
         "bodyFatPercent": null
@@ -2104,9 +2440,9 @@
         "kgToTarget": null
       },
       "coaching": {
-        "topPriority": "未取得データを確認",
+        "topPriority": "回復を守りながら減量",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数は基準クリア。今日は追加で追い込みすぎず、食事と筋トレの質を優先する。",
           "睡眠が短いので、筋トレはフォーム重視で各種目2セットまで。夜は就寝前30分のスマホ時間を削る。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
@@ -2114,16 +2450,16 @@
         "deltas": {
           "weightKg": null,
           "bodyFatPercent": null,
-          "sleepHours": 3.58,
-          "steps": null,
-          "activeEnergyKcal": null
+          "sleepHours": null,
+          "steps": 5289,
+          "activeEnergyKcal": 95
         },
         "sevenDay": {
           "sleepHours": 3.81,
-          "steps": 3707,
-          "activeEnergyKcal": 324,
-          "weightKg": 81.4,
-          "bodyFatPercent": 27.33
+          "steps": 6654,
+          "activeEnergyKcal": 385,
+          "weightKg": 81.34,
+          "bodyFatPercent": 27.48
         }
       }
     },
@@ -2183,15 +2519,15 @@
           "weightKg": null,
           "bodyFatPercent": null,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -9019,
+          "activeEnergyKcal": -359
         },
         "sevenDay": {
           "sleepHours": 3.81,
-          "steps": 4111,
-          "activeEnergyKcal": 294,
-          "weightKg": 81.22,
-          "bodyFatPercent": 27.68
+          "steps": 6721,
+          "activeEnergyKcal": 388,
+          "weightKg": 81.2,
+          "bodyFatPercent": 27.76
         }
       }
     },
@@ -2256,10 +2592,10 @@
         },
         "sevenDay": {
           "sleepHours": 3.81,
-          "steps": 4168,
-          "activeEnergyKcal": 266,
-          "weightKg": 81.6,
-          "bodyFatPercent": 28
+          "steps": 6498,
+          "activeEnergyKcal": 372,
+          "weightKg": 81.5,
+          "bodyFatPercent": 28.02
         }
       }
     },
@@ -2289,8 +2625,8 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 3705,
+        "activeEnergyKcal": 371,
         "weightKg": 81.7,
         "bodyMassIndex": 31.1,
         "bodyFatPercent": 28.5
@@ -2316,7 +2652,7 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと4,295歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は高め。主食を抜くより、毎食たんぱく質を先に食べて間食を1回減らす。",
           "79.0kgまであと19.7kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
@@ -2325,15 +2661,15 @@
           "weightKg": -1,
           "bodyFatPercent": 0.1,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -632.5,
+          "activeEnergyKcal": 188
         },
         "sevenDay": {
           "sleepHours": 3.81,
-          "steps": 4058,
-          "activeEnergyKcal": 241,
-          "weightKg": 81.7,
-          "bodyFatPercent": 28.48
+          "steps": 6385,
+          "activeEnergyKcal": 376,
+          "weightKg": 81.58,
+          "bodyFatPercent": 28.4
         }
       }
     },
@@ -2363,8 +2699,8 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 2801,
+        "activeEnergyKcal": 429,
         "weightKg": 80.4,
         "bodyMassIndex": 30.6,
         "bodyFatPercent": 27.8
@@ -2390,7 +2726,7 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと5,199歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kgまであと18.4kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
@@ -2399,15 +2735,15 @@
           "weightKg": -1.3,
           "bodyFatPercent": -0.7,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -904,
+          "activeEnergyKcal": 58
         },
         "sevenDay": {
           "sleepHours": 3.38,
-          "steps": 4629,
-          "activeEnergyKcal": 209,
-          "weightKg": 81.53,
-          "bodyFatPercent": 28.4
+          "steps": 6368,
+          "activeEnergyKcal": 394,
+          "weightKg": 81.44,
+          "bodyFatPercent": 28.34
         }
       }
     },
@@ -2437,8 +2773,8 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 7205,
+        "activeEnergyKcal": 641,
         "weightKg": 81.5,
         "bodyMassIndex": 31.1,
         "bodyFatPercent": 27.3
@@ -2464,7 +2800,7 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと795歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kgまであと19.5kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
@@ -2473,13 +2809,13 @@
           "weightKg": 1.1,
           "bodyFatPercent": -0.5,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 4404,
+          "activeEnergyKcal": 212
         },
         "sevenDay": {
           "sleepHours": 5.17,
-          "steps": 4629,
-          "activeEnergyKcal": 209,
+          "steps": 6508,
+          "activeEnergyKcal": 421,
           "weightKg": 81.52,
           "bodyFatPercent": 28.18
         }
@@ -2541,13 +2877,13 @@
           "weightKg": -0.3,
           "bodyFatPercent": -0.3,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -3528.5,
+          "activeEnergyKcal": -332
         },
         "sevenDay": {
           "sleepHours": 5.17,
-          "steps": 4311,
-          "activeEnergyKcal": 242,
+          "steps": 5798,
+          "activeEnergyKcal": 394,
           "weightKg": 81.47,
           "bodyFatPercent": 27.98
         }
@@ -2612,8 +2948,8 @@
         },
         "sevenDay": {
           "sleepHours": 6.33,
-          "steps": 4261,
-          "activeEnergyKcal": 277,
+          "steps": 4394,
+          "activeEnergyKcal": 364,
           "weightKg": 81.5,
           "bodyFatPercent": 28.01
         }
@@ -2643,11 +2979,11 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
-        "weightKg": null,
-        "bodyMassIndex": null,
-        "bodyFatPercent": null
+        "steps": 14018,
+        "activeEnergyKcal": 655,
+        "weightKg": 81.7,
+        "bodyMassIndex": 31.1,
+        "bodyFatPercent": 28.2
       },
       "average7": {
         "sleepHours": null,
@@ -2670,24 +3006,24 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数は基準クリア。今日は追加で追い込みすぎず、食事と筋トレの質を優先する。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
-          "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
-          "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
+          "体脂肪率は高め。主食を抜くより、毎食たんぱく質を先に食べて間食を1回減らす。",
+          "79.0kgまであと19.7kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
-          "weightKg": null,
-          "bodyFatPercent": null,
+          "weightKg": 0,
+          "bodyFatPercent": 0,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 9908,
+          "activeEnergyKcal": 272
         },
         "sevenDay": {
           "sleepHours": 6.33,
-          "steps": 4041,
-          "activeEnergyKcal": 292,
-          "weightKg": 81.53,
-          "bodyFatPercent": 27.87
+          "steps": 5693,
+          "activeEnergyKcal": 424,
+          "weightKg": 81.56,
+          "bodyFatPercent": 27.91
         }
       }
     },
@@ -2747,15 +3083,15 @@
           "weightKg": 0.9,
           "bodyFatPercent": -0.7,
           "sleepHours": null,
-          "steps": 2434.5,
-          "activeEnergyKcal": 669
+          "steps": -7473.5,
+          "activeEnergyKcal": 397
         },
         "sevenDay": {
           "sleepHours": 6.33,
-          "steps": 4777,
-          "activeEnergyKcal": 581,
-          "weightKg": 81.52,
-          "bodyFatPercent": 27.72
+          "steps": 6009,
+          "activeEnergyKcal": 549,
+          "weightKg": 81.54,
+          "bodyFatPercent": 27.79
         }
       }
     },
@@ -2783,11 +3119,11 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
-        "weightKg": null,
-        "bodyMassIndex": null,
-        "bodyFatPercent": null
+        "steps": 9446,
+        "activeEnergyKcal": 433,
+        "weightKg": 82.6,
+        "bodyMassIndex": 31.5,
+        "bodyFatPercent": 27.5
       },
       "average7": {
         "sleepHours": null,
@@ -2810,24 +3146,24 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数は基準クリア。今日は追加で追い込みすぎず、食事と筋トレの質を優先する。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
-          "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
+          "79.0kgまであと20.6kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
-          "weightKg": null,
-          "bodyFatPercent": null,
+          "weightKg": 0,
+          "bodyFatPercent": 0,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 2901.5,
+          "activeEnergyKcal": -619
         },
         "sevenDay": {
           "sleepHours": 6.33,
-          "steps": 4777,
-          "activeEnergyKcal": 581,
-          "weightKg": 81.48,
-          "bodyFatPercent": 27.56
+          "steps": 6829,
+          "activeEnergyKcal": 557,
+          "weightKg": 81.67,
+          "bodyFatPercent": 27.64
         }
       }
     },
@@ -2855,11 +3191,11 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
-        "weightKg": null,
-        "bodyMassIndex": null,
-        "bodyFatPercent": null
+        "steps": 2633,
+        "activeEnergyKcal": 264,
+        "weightKg": 81.7,
+        "bodyMassIndex": 31.1,
+        "bodyFatPercent": 27.6
       },
       "average7": {
         "sleepHours": null,
@@ -2882,24 +3218,24 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと5,367歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
-          "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
+          "79.0kgまであと19.7kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
-          "weightKg": null,
-          "bodyFatPercent": null,
+          "weightKg": -0.9,
+          "bodyFatPercent": 0.1,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -6813,
+          "activeEnergyKcal": -169
         },
         "sevenDay": {
           "sleepHours": 6.33,
-          "steps": 4777,
-          "activeEnergyKcal": 581,
-          "weightKg": 81.75,
-          "bodyFatPercent": 27.5
+          "steps": 6805,
+          "activeEnergyKcal": 534,
+          "weightKg": 81.86,
+          "bodyFatPercent": 27.61
         }
       }
     },
@@ -2927,11 +3263,11 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
-        "weightKg": null,
-        "bodyMassIndex": null,
-        "bodyFatPercent": null
+        "steps": 2039,
+        "activeEnergyKcal": 370,
+        "weightKg": 81.7,
+        "bodyMassIndex": 31.1,
+        "bodyFatPercent": 27.7
       },
       "average7": {
         "sleepHours": null,
@@ -2954,24 +3290,24 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと5,961歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
-          "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
+          "79.0kgまであと19.7kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
-          "weightKg": null,
-          "bodyFatPercent": null,
+          "weightKg": 0,
+          "bodyFatPercent": 0.1,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -594,
+          "activeEnergyKcal": 106
         },
         "sevenDay": {
           "sleepHours": 6.33,
-          "steps": 4777,
-          "activeEnergyKcal": 581,
-          "weightKg": 81.83,
-          "bodyFatPercent": 27.57
+          "steps": 6067,
+          "activeEnergyKcal": 495,
+          "weightKg": 81.89,
+          "bodyFatPercent": 27.67
         }
       }
     },
@@ -3026,18 +3362,18 @@
           "79.0kgまであと18.9kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
-          "weightKg": -1.7,
-          "bodyFatPercent": -2,
+          "weightKg": -0.8,
+          "bodyFatPercent": -2.2,
           "sleepHours": null,
-          "steps": 3106,
-          "activeEnergyKcal": -550
+          "steps": 7611.5,
+          "activeEnergyKcal": 132
         },
         "sevenDay": {
           "sleepHours": 6,
-          "steps": 6768,
-          "activeEnergyKcal": 646,
-          "weightKg": 81.73,
-          "bodyFatPercent": 27.07
+          "steps": 6920,
+          "activeEnergyKcal": 523,
+          "weightKg": 81.84,
+          "bodyFatPercent": 27.46
         }
       }
     },
@@ -3100,10 +3436,10 @@
         },
         "sevenDay": {
           "sleepHours": 5.25,
-          "steps": 7842,
-          "activeEnergyKcal": 702,
-          "weightKg": 81.43,
-          "bodyFatPercent": 26.37
+          "steps": 7380,
+          "activeEnergyKcal": 547,
+          "weightKg": 81.71,
+          "bodyFatPercent": 27.16
         }
       }
     },
@@ -3166,10 +3502,10 @@
         },
         "sevenDay": {
           "sleepHours": 6.04,
-          "steps": 6501,
-          "activeEnergyKcal": 594,
-          "weightKg": 81.45,
-          "bodyFatPercent": 26.67
+          "steps": 5732,
+          "activeEnergyKcal": 492,
+          "weightKg": 81.69,
+          "bodyFatPercent": 27.07
         }
       }
     },
@@ -3232,10 +3568,10 @@
         },
         "sevenDay": {
           "sleepHours": 5.9,
-          "steps": 6985,
-          "activeEnergyKcal": 446,
-          "weightKg": 81.28,
-          "bodyFatPercent": 26.53
+          "steps": 6008,
+          "activeEnergyKcal": 407,
+          "weightKg": 81.59,
+          "bodyFatPercent": 26.99
         }
       }
     },
@@ -3263,11 +3599,11 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
-        "weightKg": null,
-        "bodyMassIndex": null,
-        "bodyFatPercent": null
+        "steps": 9726,
+        "activeEnergyKcal": 434,
+        "weightKg": 81.9,
+        "bodyMassIndex": 31.2,
+        "bodyFatPercent": 26.9
       },
       "average7": {
         "sleepHours": null,
@@ -3290,24 +3626,24 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数は基準クリア。今日は追加で追い込みすぎず、食事と筋トレの質を優先する。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
-          "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
+          "79.0kgまであと19.9kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
-          "weightKg": null,
-          "bodyFatPercent": null,
+          "weightKg": 0,
+          "bodyFatPercent": 0,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 1247.5,
+          "activeEnergyKcal": -26
         },
         "sevenDay": {
           "sleepHours": 5.9,
-          "steps": 6985,
-          "activeEnergyKcal": 446,
-          "weightKg": 81.28,
-          "bodyFatPercent": 26.53
+          "steps": 6048,
+          "activeEnergyKcal": 408,
+          "weightKg": 81.49,
+          "bodyFatPercent": 26.9
         }
       }
     },
@@ -3367,15 +3703,15 @@
           "weightKg": 0.1,
           "bodyFatPercent": 0.7,
           "sleepHours": null,
-          "steps": -302.5,
-          "activeEnergyKcal": 95
+          "steps": -1550,
+          "activeEnergyKcal": 121
         },
         "sevenDay": {
           "sleepHours": 5.9,
-          "steps": 7223,
-          "activeEnergyKcal": 468,
-          "weightKg": 81.42,
-          "bodyFatPercent": 26.74
+          "steps": 6840,
+          "activeEnergyKcal": 449,
+          "weightKg": 81.53,
+          "bodyFatPercent": 26.9
         }
       }
     },
@@ -3440,10 +3776,10 @@
         },
         "sevenDay": {
           "sleepHours": 5.9,
-          "steps": 6353,
-          "activeEnergyKcal": 472,
-          "weightKg": 81.52,
-          "bodyFatPercent": 27.05
+          "steps": 6835,
+          "activeEnergyKcal": 466,
+          "weightKg": 81.57,
+          "bodyFatPercent": 27.03
         }
       }
     },
@@ -3506,10 +3842,10 @@
         },
         "sevenDay": {
           "sleepHours": 5.61,
-          "steps": 5311,
-          "activeEnergyKcal": 446,
-          "weightKg": 81.58,
-          "bodyFatPercent": 27.12
+          "steps": 5942,
+          "activeEnergyKcal": 445,
+          "weightKg": 81.63,
+          "bodyFatPercent": 27.09
         }
       }
     },
@@ -3572,10 +3908,10 @@
         },
         "sevenDay": {
           "sleepHours": 6.08,
-          "steps": 4655,
-          "activeEnergyKcal": 416,
-          "weightKg": 81.65,
-          "bodyFatPercent": 27.23
+          "steps": 5379,
+          "activeEnergyKcal": 418,
+          "weightKg": 81.69,
+          "bodyFatPercent": 27.19
         }
       }
     },
@@ -3640,10 +3976,10 @@
         },
         "sevenDay": {
           "sleepHours": 5.57,
-          "steps": 5080,
-          "activeEnergyKcal": 438,
-          "weightKg": 81.62,
-          "bodyFatPercent": 27.1
+          "steps": 5744,
+          "activeEnergyKcal": 437,
+          "weightKg": 81.66,
+          "bodyFatPercent": 27.07
         }
       }
     },
@@ -3706,10 +4042,10 @@
         },
         "sevenDay": {
           "sleepHours": 5.58,
-          "steps": 6282,
-          "activeEnergyKcal": 461,
-          "weightKg": 81.62,
-          "bodyFatPercent": 27.22
+          "steps": 6774,
+          "activeEnergyKcal": 457,
+          "weightKg": 81.66,
+          "bodyFatPercent": 27.17
         }
       }
     },
@@ -4003,11 +4339,11 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
-        "weightKg": null,
-        "bodyMassIndex": null,
-        "bodyFatPercent": null
+        "steps": 7252,
+        "activeEnergyKcal": 423,
+        "weightKg": 80.9,
+        "bodyMassIndex": 30.8,
+        "bodyFatPercent": 27.6
       },
       "average7": {
         "sleepHours": null,
@@ -4030,24 +4366,24 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと748歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
-          "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
+          "79.0kgまであと18.9kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
-          "weightKg": null,
-          "bodyFatPercent": null,
+          "weightKg": 0,
+          "bodyFatPercent": 0,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 5753.5,
+          "activeEnergyKcal": 112
         },
         "sevenDay": {
           "sleepHours": 5.38,
-          "steps": 5388,
+          "steps": 5654,
           "activeEnergyKcal": 421,
-          "weightKg": 81.37,
-          "bodyFatPercent": 27.22
+          "weightKg": 81.3,
+          "bodyFatPercent": 27.27
         }
       }
     },
@@ -4105,15 +4441,15 @@
           "weightKg": 2.5,
           "bodyFatPercent": 0.3,
           "sleepHours": null,
-          "steps": 5892,
-          "activeEnergyKcal": 5
+          "steps": 138.5,
+          "activeEnergyKcal": -107
         },
         "sevenDay": {
           "sleepHours": 5.3,
-          "steps": 5780,
-          "activeEnergyKcal": 407,
-          "weightKg": 81.72,
-          "bodyFatPercent": 27.4
+          "steps": 5991,
+          "activeEnergyKcal": 409,
+          "weightKg": 81.6,
+          "bodyFatPercent": 27.43
         }
       }
     },
@@ -4176,10 +4512,10 @@
         },
         "sevenDay": {
           "sleepHours": 5.62,
-          "steps": 5250,
-          "activeEnergyKcal": 410,
-          "weightKg": 81.83,
-          "bodyFatPercent": 27.42
+          "steps": 5536,
+          "activeEnergyKcal": 412,
+          "weightKg": 81.7,
+          "bodyFatPercent": 27.44
         }
       }
     },
@@ -4244,9 +4580,9 @@
         },
         "sevenDay": {
           "sleepHours": 5.44,
-          "steps": 4717,
-          "activeEnergyKcal": 398,
-          "weightKg": 81.93,
+          "steps": 5080,
+          "activeEnergyKcal": 401,
+          "weightKg": 81.79,
           "bodyFatPercent": 27.6
         }
       }
@@ -4259,8 +4595,8 @@
       "missing": [],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 6745,
+        "activeEnergyKcal": 384,
         "weightKg": 82.1,
         "bodyMassIndex": 31.3,
         "bodyFatPercent": 27.7
@@ -4286,7 +4622,7 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと1,255歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kgまであと20.1kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
@@ -4295,14 +4631,182 @@
           "weightKg": 0,
           "bodyFatPercent": 0,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 4226.5,
+          "activeEnergyKcal": 39
         },
         "sevenDay": {
           "sleepHours": 5.47,
-          "steps": 5148,
-          "activeEnergyKcal": 394,
+          "steps": 5676,
+          "activeEnergyKcal": 397,
+          "weightKg": 81.86,
+          "bodyFatPercent": 27.61
+        }
+      }
+    },
+    {
+      "date": "2026-08-12",
+      "status": "unknown",
+      "bodyCompositionDate": null,
+      "readiness": null,
+      "missing": [],
+      "metrics": {
+        "sleepHours": null,
+        "steps": 6087,
+        "activeEnergyKcal": 474,
+        "weightKg": 81,
+        "bodyMassIndex": 30.9,
+        "bodyFatPercent": 27.7
+      },
+      "average7": {
+        "sleepHours": null,
+        "steps": null,
+        "activeEnergyKcal": null,
+        "weightKg": null,
+        "bodyFatPercent": null
+      },
+      "diffFromAverage7": {
+        "sleepHours": null,
+        "steps": null,
+        "activeEnergyKcal": null,
+        "weightKg": null,
+        "bodyFatPercent": null
+      },
+      "goal": {
+        "weightTargetKg": 62,
+        "kgToTarget": null
+      },
+      "coaching": {
+        "topPriority": "未取得データを確認",
+        "actions": [
+          "歩数はあと1,913歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
+          "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
+          "79.0kgまであと19.0kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
+        ],
+        "deltas": {
+          "weightKg": -1.1,
+          "bodyFatPercent": 0,
+          "sleepHours": null,
+          "steps": -658,
+          "activeEnergyKcal": 90
+        },
+        "sevenDay": {
+          "sleepHours": 6.04,
+          "steps": 6286,
+          "activeEnergyKcal": 410,
+          "weightKg": 81.86,
+          "bodyFatPercent": 27.7
+        }
+      }
+    },
+    {
+      "date": "2026-08-13",
+      "status": "unknown",
+      "bodyCompositionDate": null,
+      "readiness": null,
+      "missing": [],
+      "metrics": {
+        "sleepHours": null,
+        "steps": 9268,
+        "activeEnergyKcal": 365,
+        "weightKg": null,
+        "bodyMassIndex": null,
+        "bodyFatPercent": null
+      },
+      "average7": {
+        "sleepHours": null,
+        "steps": null,
+        "activeEnergyKcal": null,
+        "weightKg": null,
+        "bodyFatPercent": null
+      },
+      "diffFromAverage7": {
+        "sleepHours": null,
+        "steps": null,
+        "activeEnergyKcal": null,
+        "weightKg": null,
+        "bodyFatPercent": null
+      },
+      "goal": {
+        "weightTargetKg": 62,
+        "kgToTarget": null
+      },
+      "coaching": {
+        "topPriority": "未取得データを確認",
+        "actions": [
+          "歩数は基準クリア。今日は追加で追い込みすぎず、食事と筋トレの質を優先する。",
+          "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
+          "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
+          "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
+        ],
+        "deltas": {
+          "weightKg": null,
+          "bodyFatPercent": null,
+          "sleepHours": null,
+          "steps": 3181,
+          "activeEnergyKcal": -109
+        },
+        "sevenDay": {
+          "sleepHours": 6.04,
+          "steps": 7395,
+          "activeEnergyKcal": 418,
           "weightKg": 82.02,
+          "bodyFatPercent": 27.72
+        }
+      }
+    },
+    {
+      "date": "2026-08-14",
+      "status": "unknown",
+      "bodyCompositionDate": null,
+      "readiness": null,
+      "missing": [],
+      "metrics": {
+        "sleepHours": null,
+        "steps": 6087,
+        "activeEnergyKcal": 397,
+        "weightKg": 82.1,
+        "bodyMassIndex": 31.3,
+        "bodyFatPercent": 27
+      },
+      "average7": {
+        "sleepHours": null,
+        "steps": null,
+        "activeEnergyKcal": null,
+        "weightKg": null,
+        "bodyFatPercent": null
+      },
+      "diffFromAverage7": {
+        "sleepHours": null,
+        "steps": null,
+        "activeEnergyKcal": null,
+        "weightKg": null,
+        "bodyFatPercent": null
+      },
+      "goal": {
+        "weightTargetKg": 62,
+        "kgToTarget": null
+      },
+      "coaching": {
+        "topPriority": "未取得データを確認",
+        "actions": [
+          "歩数はあと1,913歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
+          "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
+          "79.0kgまであと20.1kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
+        ],
+        "deltas": {
+          "weightKg": null,
+          "bodyFatPercent": null,
+          "sleepHours": null,
+          "steps": -3181,
+          "activeEnergyKcal": 32
+        },
+        "sevenDay": {
+          "sleepHours": 6.04,
+          "steps": 7229,
+          "activeEnergyKcal": 414,
+          "weightKg": 82.22,
           "bodyFatPercent": 27.62
         }
       }
@@ -4359,17 +4863,17 @@
         ],
         "deltas": {
           "weightKg": 0,
-          "bodyFatPercent": 0.1,
+          "bodyFatPercent": 0.8,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 15,
+          "activeEnergyKcal": 9
         },
         "sevenDay": {
-          "sleepHours": 6.21,
-          "steps": 6003,
-          "activeEnergyKcal": 399,
-          "weightKg": 82.2,
-          "bodyFatPercent": 27.73
+          "sleepHours": 6.81,
+          "steps": 7045,
+          "activeEnergyKcal": 427,
+          "weightKg": 82,
+          "bodyFatPercent": 27.6
         }
       }
     },
@@ -4431,11 +4935,11 @@
           "activeEnergyKcal": -158
         },
         "sevenDay": {
-          "sleepHours": 5.97,
-          "steps": 6724,
-          "activeEnergyKcal": 386,
-          "weightKg": 82.28,
-          "bodyFatPercent": 27.92
+          "sleepHours": 5.9,
+          "steps": 5987,
+          "activeEnergyKcal": 374,
+          "weightKg": 81.8,
+          "bodyFatPercent": 27.77
         }
       }
     },
@@ -4499,11 +5003,11 @@
           "activeEnergyKcal": -44
         },
         "sevenDay": {
-          "sleepHours": 5.97,
-          "steps": 6408,
-          "activeEnergyKcal": 356,
-          "weightKg": 82.21,
-          "bodyFatPercent": 27.81
+          "sleepHours": 5.9,
+          "steps": 6317,
+          "activeEnergyKcal": 354,
+          "weightKg": 81.75,
+          "bodyFatPercent": 27.68
         }
       }
     },
@@ -4565,11 +5069,11 @@
           "activeEnergyKcal": 90
         },
         "sevenDay": {
-          "sleepHours": 5.82,
-          "steps": 5634,
-          "activeEnergyKcal": 352,
-          "weightKg": 81.97,
-          "bodyFatPercent": 27.9
+          "sleepHours": 5.4,
+          "steps": 5745,
+          "activeEnergyKcal": 341,
+          "weightKg": 81.68,
+          "bodyFatPercent": 27.82
         }
       }
     },
@@ -4634,10 +5138,10 @@
         },
         "sevenDay": {
           "sleepHours": 5.4,
-          "steps": 3727,
-          "activeEnergyKcal": 274,
-          "weightKg": 81.91,
-          "bodyFatPercent": 28.03
+          "steps": 5028,
+          "activeEnergyKcal": 294,
+          "weightKg": 81.88,
+          "bodyFatPercent": 27.97
         }
       }
     },
@@ -4667,8 +5171,8 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 4614,
+        "activeEnergyKcal": 556,
         "weightKg": 80.8,
         "bodyMassIndex": 30.8,
         "bodyFatPercent": 26.3
@@ -4694,7 +5198,7 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと3,386歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kgまであと18.8kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
@@ -4703,15 +5207,15 @@
           "weightKg": -1.4,
           "bodyFatPercent": -2.3,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 3548.5,
+          "activeEnergyKcal": 409
         },
         "sevenDay": {
           "sleepHours": 5.4,
-          "steps": 3968,
-          "activeEnergyKcal": 260,
+          "steps": 4363,
+          "activeEnergyKcal": 322,
           "weightKg": 81.73,
-          "bodyFatPercent": 27.83
+          "bodyFatPercent": 27.73
         }
       }
     },
@@ -4741,8 +5245,8 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 10516,
+        "activeEnergyKcal": 567,
         "weightKg": 81.1,
         "bodyMassIndex": 30.9,
         "bodyFatPercent": 27.6
@@ -4768,7 +5272,7 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数は基準クリア。今日は追加で追い込みすぎず、食事と筋トレの質を優先する。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kgまであと19.1kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
@@ -4777,13 +5281,13 @@
           "weightKg": 0.3,
           "bodyFatPercent": 1.3,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 5902,
+          "activeEnergyKcal": 11
         },
         "sevenDay": {
           "sleepHours": 5.4,
-          "steps": 3968,
-          "activeEnergyKcal": 260,
+          "steps": 4996,
+          "activeEnergyKcal": 346,
           "weightKg": 81.59,
           "bodyFatPercent": 27.81
         }
@@ -4815,8 +5319,8 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 5882,
+        "activeEnergyKcal": 412,
         "weightKg": 80.9,
         "bodyMassIndex": 30.8,
         "bodyFatPercent": 27.1
@@ -4842,7 +5346,7 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと2,118歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kgまであと18.9kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
@@ -4851,13 +5355,13 @@
           "weightKg": -0.2,
           "bodyFatPercent": -0.5,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -4634,
+          "activeEnergyKcal": -155
         },
         "sevenDay": {
           "sleepHours": 4.83,
-          "steps": 3435,
-          "activeEnergyKcal": 223,
+          "steps": 4965,
+          "activeEnergyKcal": 347,
           "weightKg": 81.41,
           "bodyFatPercent": 27.71
         }
@@ -4889,8 +5393,8 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 9085,
+        "activeEnergyKcal": 497,
         "weightKg": 81.8,
         "bodyMassIndex": 31.2,
         "bodyFatPercent": 27
@@ -4916,7 +5420,7 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数は基準クリア。今日は追加で追い込みすぎず、食事と筋トレの質を優先する。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kgまであと19.8kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
@@ -4925,13 +5429,13 @@
           "weightKg": 0.9,
           "bodyFatPercent": -0.1,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 3203,
+          "activeEnergyKcal": 85
         },
         "sevenDay": {
           "sleepHours": 4.42,
-          "steps": 2880,
-          "activeEnergyKcal": 215,
+          "steps": 5534,
+          "activeEnergyKcal": 382,
           "weightKg": 81.47,
           "bodyFatPercent": 27.47
         }
@@ -4963,8 +5467,8 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 2771,
+        "activeEnergyKcal": 307,
         "weightKg": 81.2,
         "bodyMassIndex": 30.9,
         "bodyFatPercent": 28.5
@@ -4990,7 +5494,7 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと5,229歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は高め。主食を抜くより、毎食たんぱく質を先に食べて間食を1回減らす。",
           "79.0kgまであと19.2kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
@@ -4999,13 +5503,13 @@
           "weightKg": -0.6,
           "bodyFatPercent": 1.5,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -6314,
+          "activeEnergyKcal": -190
         },
         "sevenDay": {
           "sleepHours": 4.42,
-          "steps": 1904,
-          "activeEnergyKcal": 221,
+          "steps": 5239,
+          "activeEnergyKcal": 397,
           "weightKg": 81.39,
           "bodyFatPercent": 27.66
         }
@@ -5065,13 +5569,13 @@
           "weightKg": -0.5,
           "bodyFatPercent": -0.1,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 1498,
+          "activeEnergyKcal": 32
         },
         "sevenDay": {
           "sleepHours": 6.92,
-          "steps": 2667,
-          "activeEnergyKcal": 243,
+          "steps": 5458,
+          "activeEnergyKcal": 404,
           "weightKg": 81.24,
           "bodyFatPercent": 27.64
         }
@@ -5138,8 +5642,8 @@
         },
         "sevenDay": {
           "sleepHours": 6.92,
-          "steps": 3912,
-          "activeEnergyKcal": 381,
+          "steps": 5813,
+          "activeEnergyKcal": 443,
           "weightKg": 81.11,
           "bodyFatPercent": 27.49
         }
@@ -5169,11 +5673,11 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
-        "weightKg": null,
-        "bodyMassIndex": null,
-        "bodyFatPercent": null
+        "steps": 9385,
+        "activeEnergyKcal": 451,
+        "weightKg": 81.3,
+        "bodyMassIndex": 31,
+        "bodyFatPercent": 27.5
       },
       "average7": {
         "sleepHours": null,
@@ -5196,24 +5700,24 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数は基準クリア。今日は追加で追い込みすぎず、食事と筋トレの質を優先する。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
-          "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
+          "79.0kgまであと19.3kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
-          "weightKg": null,
-          "bodyFatPercent": null,
+          "weightKg": 0,
+          "bodyFatPercent": 0,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 5831,
+          "activeEnergyKcal": 29
         },
         "sevenDay": {
           "sleepHours": 6.92,
-          "steps": 3912,
-          "activeEnergyKcal": 381,
-          "weightKg": 81.17,
-          "bodyFatPercent": 27.68
+          "steps": 6495,
+          "activeEnergyKcal": 428,
+          "weightKg": 81.19,
+          "bodyFatPercent": 27.66
         }
       }
     },
@@ -5273,15 +5777,15 @@
           "weightKg": -0.4,
           "bodyFatPercent": 0.3,
           "sleepHours": null,
-          "steps": 384,
-          "activeEnergyKcal": -77
+          "steps": -5447,
+          "activeEnergyKcal": -106
         },
         "sevenDay": {
           "sleepHours": 6.92,
-          "steps": 3920,
-          "activeEnergyKcal": 369,
-          "weightKg": 81.13,
-          "bodyFatPercent": 27.72
+          "steps": 5555,
+          "activeEnergyKcal": 396,
+          "weightKg": 81.16,
+          "bodyFatPercent": 27.69
         }
       }
     },
@@ -5346,10 +5850,10 @@
         },
         "sevenDay": {
           "sleepHours": 6.92,
-          "steps": 3737,
-          "activeEnergyKcal": 363,
-          "weightKg": 81.23,
-          "bodyFatPercent": 27.9
+          "steps": 5170,
+          "activeEnergyKcal": 386,
+          "weightKg": 81.24,
+          "bodyFatPercent": 27.84
         }
       }
     },
@@ -5414,10 +5918,10 @@
         },
         "sevenDay": {
           "sleepHours": 6.92,
-          "steps": 3902,
-          "activeEnergyKcal": 343,
-          "weightKg": 81.23,
-          "bodyFatPercent": 27.72
+          "steps": 4524,
+          "activeEnergyKcal": 354,
+          "weightKg": 81.24,
+          "bodyFatPercent": 27.69
         }
       }
     },
@@ -5480,10 +5984,10 @@
         },
         "sevenDay": {
           "sleepHours": 5.96,
-          "steps": 3602,
-          "activeEnergyKcal": 344,
-          "weightKg": 81.37,
-          "bodyFatPercent": 27.63
+          "steps": 4428,
+          "activeEnergyKcal": 359,
+          "weightKg": 81.36,
+          "bodyFatPercent": 27.61
         }
       }
     },
@@ -5511,11 +6015,11 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
-        "weightKg": null,
-        "bodyMassIndex": null,
-        "bodyFatPercent": null
+        "steps": 2860,
+        "activeEnergyKcal": 340,
+        "weightKg": 82,
+        "bodyMassIndex": 31.2,
+        "bodyFatPercent": 28
       },
       "average7": {
         "sleepHours": null,
@@ -5538,24 +6042,24 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと5,140歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
-          "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
-          "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
+          "体脂肪率は高め。主食を抜くより、毎食たんぱく質を先に食べて間食を1回減らす。",
+          "79.0kgまであと20.0kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
-          "weightKg": null,
-          "bodyFatPercent": null,
+          "weightKg": 0,
+          "bodyFatPercent": 0,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 757.5,
+          "activeEnergyKcal": -5
         },
         "sevenDay": {
           "sleepHours": 5,
-          "steps": 3469,
-          "activeEnergyKcal": 345,
-          "weightKg": 81.5,
-          "bodyFatPercent": 27.48
+          "steps": 4227,
+          "activeEnergyKcal": 359,
+          "weightKg": 81.54,
+          "bodyFatPercent": 27.56
         }
       }
     },
@@ -5583,8 +6087,8 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 4451,
+        "activeEnergyKcal": 463,
         "weightKg": null,
         "bodyMassIndex": null,
         "bodyFatPercent": null
@@ -5610,7 +6114,7 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと3,549歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
@@ -5619,15 +6123,15 @@
           "weightKg": null,
           "bodyFatPercent": null,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 1591,
+          "activeEnergyKcal": 123
         },
         "sevenDay": {
           "sleepHours": 5,
-          "steps": 3448,
-          "activeEnergyKcal": 325,
-          "weightKg": 81.55,
-          "bodyFatPercent": 27.48
+          "steps": 4355,
+          "activeEnergyKcal": 365,
+          "weightKg": 81.58,
+          "bodyFatPercent": 27.57
         }
       }
     },
@@ -5655,8 +6159,8 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 4883,
+        "activeEnergyKcal": 396,
         "weightKg": null,
         "bodyMassIndex": null,
         "bodyFatPercent": null
@@ -5682,7 +6186,7 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと3,117歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
@@ -5691,15 +6195,15 @@
           "weightKg": null,
           "bodyFatPercent": null,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 432,
+          "activeEnergyKcal": -67
         },
         "sevenDay": {
           "sleepHours": 5,
-          "steps": 3448,
-          "activeEnergyKcal": 325,
-          "weightKg": 81.55,
-          "bodyFatPercent": 27.48
+          "steps": 3712,
+          "activeEnergyKcal": 357,
+          "weightKg": 81.64,
+          "bodyFatPercent": 27.58
         }
       }
     },
@@ -5727,8 +6231,8 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 8738,
+        "activeEnergyKcal": 651,
         "weightKg": null,
         "bodyMassIndex": null,
         "bodyFatPercent": null
@@ -5754,7 +6258,7 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数は基準クリア。今日は追加で追い込みすぎず、食事と筋トレの質を優先する。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
@@ -5763,15 +6267,15 @@
           "weightKg": null,
           "bodyFatPercent": null,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 3855,
+          "activeEnergyKcal": 255
         },
         "sevenDay": {
           "sleepHours": 5,
-          "steps": 3284,
-          "activeEnergyKcal": 319,
-          "weightKg": 81.77,
-          "bodyFatPercent": 27.37
+          "steps": 4398,
+          "activeEnergyKcal": 401,
+          "weightKg": 81.83,
+          "bodyFatPercent": 27.53
         }
       }
     },
@@ -5828,18 +6332,18 @@
           "79.0kgまであと20.3kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
-          "weightKg": 0.3,
-          "bodyFatPercent": -1.6,
+          "weightKg": null,
+          "bodyFatPercent": null,
           "sleepHours": null,
-          "steps": 7166.5,
-          "activeEnergyKcal": 59
+          "steps": 531,
+          "activeEnergyKcal": -247
         },
         "sevenDay": {
           "sleepHours": 5,
-          "steps": 5311,
-          "activeEnergyKcal": 339,
+          "steps": 5267,
+          "activeEnergyKcal": 409,
           "weightKg": 82.03,
-          "bodyFatPercent": 26.77
+          "bodyFatPercent": 27.08
         }
       }
     },
@@ -5904,10 +6408,10 @@
         },
         "sevenDay": {
           "sleepHours": 5,
-          "steps": 4762,
-          "activeEnergyKcal": 329,
-          "weightKg": 81.83,
-          "bodyFatPercent": 27.1
+          "steps": 5031,
+          "activeEnergyKcal": 405,
+          "weightKg": 81.88,
+          "bodyFatPercent": 27.33
         }
       }
     },
@@ -5972,10 +6476,10 @@
         },
         "sevenDay": {
           "sleepHours": null,
-          "steps": 4935,
-          "activeEnergyKcal": 290,
-          "weightKg": 81.67,
-          "bodyFatPercent": 26.97
+          "steps": 5105,
+          "activeEnergyKcal": 388,
+          "weightKg": 81.75,
+          "bodyFatPercent": 27.23
         }
       }
     },
@@ -6038,8 +6542,8 @@
         },
         "sevenDay": {
           "sleepHours": 4.92,
-          "steps": 4212,
-          "activeEnergyKcal": 291,
+          "steps": 4989,
+          "activeEnergyKcal": 382,
           "weightKg": 81.47,
           "bodyFatPercent": 27.4
         }
@@ -6069,11 +6573,11 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
-        "weightKg": null,
-        "bodyMassIndex": null,
-        "bodyFatPercent": null
+        "steps": 5965,
+        "activeEnergyKcal": 462,
+        "weightKg": 80.9,
+        "bodyMassIndex": 30.8,
+        "bodyFatPercent": 28.7
       },
       "average7": {
         "sleepHours": null,
@@ -6096,24 +6600,24 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと2,035歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
-          "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
-          "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
+          "体脂肪率は高め。主食を抜くより、毎食たんぱく質を先に食べて間食を1回減らす。",
+          "79.0kgまであと18.9kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
-          "weightKg": null,
-          "bodyFatPercent": null,
+          "weightKg": 0,
+          "bodyFatPercent": 0,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 3921.5,
+          "activeEnergyKcal": 167
         },
         "sevenDay": {
           "sleepHours": 4.92,
-          "steps": 4212,
-          "activeEnergyKcal": 291,
-          "weightKg": 81.47,
-          "bodyFatPercent": 27.4
+          "steps": 5205,
+          "activeEnergyKcal": 382,
+          "weightKg": 81.36,
+          "bodyFatPercent": 27.66
         }
       }
     },
@@ -6170,16 +6674,16 @@
         "deltas": {
           "weightKg": 0.9,
           "bodyFatPercent": -2.2,
-          "sleepHours": -1.75,
-          "steps": 10276.5,
-          "activeEnergyKcal": 371
+          "sleepHours": null,
+          "steps": 6355,
+          "activeEnergyKcal": 204
         },
         "sevenDay": {
           "sleepHours": 4.04,
-          "steps": 5834,
-          "activeEnergyKcal": 366,
-          "weightKg": 81.54,
-          "bodyFatPercent": 27.22
+          "steps": 6267,
+          "activeEnergyKcal": 420,
+          "weightKg": 81.43,
+          "bodyFatPercent": 27.47
         }
       }
     },
@@ -6244,10 +6748,10 @@
         },
         "sevenDay": {
           "sleepHours": 4.04,
-          "steps": 5321,
-          "activeEnergyKcal": 387,
-          "weightKg": 81.42,
-          "bodyFatPercent": 27.27
+          "steps": 5413,
+          "activeEnergyKcal": 398,
+          "weightKg": 81.34,
+          "bodyFatPercent": 27.47
         }
       }
     },
@@ -6312,10 +6816,10 @@
         },
         "sevenDay": {
           "sleepHours": 4.04,
-          "steps": 4309,
-          "activeEnergyKcal": 367,
-          "weightKg": 81.22,
-          "bodyFatPercent": 27.45
+          "steps": 4545,
+          "activeEnergyKcal": 380,
+          "weightKg": 81.17,
+          "bodyFatPercent": 27.63
         }
       }
     },
@@ -6380,10 +6884,10 @@
         },
         "sevenDay": {
           "sleepHours": 4.04,
-          "steps": 4046,
-          "activeEnergyKcal": 360,
-          "weightKg": 81.18,
-          "bodyFatPercent": 27.58
+          "steps": 4321,
+          "activeEnergyKcal": 374,
+          "weightKg": 81.14,
+          "bodyFatPercent": 27.74
         }
       }
     },
@@ -6446,10 +6950,10 @@
         },
         "sevenDay": {
           "sleepHours": 4.61,
-          "steps": 5546,
-          "activeEnergyKcal": 407,
-          "weightKg": 81.2,
-          "bodyFatPercent": 27.57
+          "steps": 5606,
+          "activeEnergyKcal": 415,
+          "weightKg": 81.16,
+          "bodyFatPercent": 27.73
         }
       }
     },
@@ -6512,10 +7016,10 @@
         },
         "sevenDay": {
           "sleepHours": 4.72,
-          "steps": 5565,
-          "activeEnergyKcal": 394,
-          "weightKg": 81.35,
-          "bodyFatPercent": 27.47
+          "steps": 5622,
+          "activeEnergyKcal": 403,
+          "weightKg": 81.29,
+          "bodyFatPercent": 27.64
         }
       }
     },
@@ -6543,11 +7047,11 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
-        "weightKg": null,
-        "bodyMassIndex": null,
-        "bodyFatPercent": null
+        "steps": 2338,
+        "activeEnergyKcal": 382,
+        "weightKg": 81.8,
+        "bodyMassIndex": 31.2,
+        "bodyFatPercent": 28.1
       },
       "average7": {
         "sleepHours": null,
@@ -6570,24 +7074,24 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと5,662歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
-          "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
-          "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
+          "体脂肪率は高め。主食を抜くより、毎食たんぱく質を先に食べて間食を1回減らす。",
+          "79.0kgまであと19.8kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
-          "weightKg": null,
-          "bodyFatPercent": null,
+          "weightKg": 0,
+          "bodyFatPercent": 0,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 177.5,
+          "activeEnergyKcal": 170
         },
         "sevenDay": {
           "sleepHours": 4.72,
-          "steps": 5565,
-          "activeEnergyKcal": 394,
-          "weightKg": 81.35,
-          "bodyFatPercent": 27.47
+          "steps": 5104,
+          "activeEnergyKcal": 392,
+          "weightKg": 81.41,
+          "bodyFatPercent": 27.56
         }
       }
     },
@@ -6615,8 +7119,8 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 13443,
+        "activeEnergyKcal": 757,
         "weightKg": null,
         "bodyMassIndex": null,
         "bodyFatPercent": null
@@ -6642,7 +7146,7 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数は基準クリア。今日は追加で追い込みすぎず、食事と筋トレの質を優先する。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
@@ -6651,15 +7155,15 @@
           "weightKg": null,
           "bodyFatPercent": null,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 11105,
+          "activeEnergyKcal": 375
         },
         "sevenDay": {
           "sleepHours": 5.5,
-          "steps": 4214,
-          "activeEnergyKcal": 339,
-          "weightKg": 81.26,
-          "bodyFatPercent": 27.66
+          "steps": 5265,
+          "activeEnergyKcal": 405,
+          "weightKg": 81.35,
+          "bodyFatPercent": 27.73
         }
       }
     },
@@ -6716,18 +7220,18 @@
           "79.0kgまであと21.1kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
-          "weightKg": 1.3,
-          "bodyFatPercent": 0.1,
+          "weightKg": null,
+          "bodyFatPercent": null,
           "sleepHours": null,
-          "steps": 11047.04,
-          "activeEnergyKcal": 455
+          "steps": -235.46,
+          "activeEnergyKcal": -90
         },
         "sevenDay": {
           "sleepHours": 5.5,
-          "steps": 6304,
-          "activeEnergyKcal": 374,
-          "weightKg": 81.72,
-          "bodyFatPercent": 27.8
+          "steps": 6757,
+          "activeEnergyKcal": 430,
+          "weightKg": 81.73,
+          "bodyFatPercent": 27.85
         }
       }
     },
@@ -6792,10 +7296,10 @@
         },
         "sevenDay": {
           "sleepHours": 5.5,
-          "steps": 6372,
-          "activeEnergyKcal": 393,
-          "weightKg": 81.96,
-          "bodyFatPercent": 27.52
+          "steps": 6806,
+          "activeEnergyKcal": 443,
+          "weightKg": 81.93,
+          "bodyFatPercent": 27.62
         }
       }
     },
@@ -6823,11 +7327,11 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
-        "weightKg": null,
-        "bodyMassIndex": null,
-        "bodyFatPercent": null
+        "steps": 3343,
+        "activeEnergyKcal": 225,
+        "weightKg": 82.3,
+        "bodyMassIndex": 31.4,
+        "bodyFatPercent": 26.1
       },
       "average7": {
         "sleepHours": null,
@@ -6850,24 +7354,24 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと4,657歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
-          "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
+          "79.0kgまであと20.3kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
-          "weightKg": null,
-          "bodyFatPercent": null,
+          "weightKg": 0,
+          "bodyFatPercent": 0,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -189.5,
+          "activeEnergyKcal": -151
         },
         "sevenDay": {
           "sleepHours": 5.5,
-          "steps": 7630,
-          "activeEnergyKcal": 442,
-          "weightKg": 82.2,
-          "bodyFatPercent": 27.48
+          "steps": 7092,
+          "activeEnergyKcal": 447,
+          "weightKg": 82.15,
+          "bodyFatPercent": 27.35
         }
       }
     },
@@ -6893,8 +7397,8 @@
       ],
       "metrics": {
         "sleepHours": 5.041666666666667,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 2489,
+        "activeEnergyKcal": 409,
         "weightKg": null,
         "bodyMassIndex": null,
         "bodyFatPercent": null
@@ -6918,9 +7422,9 @@
         "kgToTarget": null
       },
       "coaching": {
-        "topPriority": "未取得データを確認",
+        "topPriority": "回復を守りながら減量",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと5,511歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠が短いので、筋トレはフォーム重視で各種目2セットまで。夜は就寝前30分のスマホ時間を削る。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
@@ -6929,15 +7433,15 @@
           "weightKg": null,
           "bodyFatPercent": null,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -854,
+          "activeEnergyKcal": 184
         },
         "sevenDay": {
           "sleepHours": 5.15,
-          "steps": 6300,
-          "activeEnergyKcal": 418,
-          "weightKg": 82.4,
-          "bodyFatPercent": 27.47
+          "steps": 5788,
+          "activeEnergyKcal": 433,
+          "weightKg": 82.26,
+          "bodyFatPercent": 27.32
         }
       }
     },
@@ -6963,8 +7467,8 @@
       ],
       "metrics": {
         "sleepHours": 5.0008333333333335,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 3548,
+        "activeEnergyKcal": 308,
         "weightKg": null,
         "bodyMassIndex": null,
         "bodyFatPercent": null
@@ -6988,9 +7492,9 @@
         "kgToTarget": null
       },
       "coaching": {
-        "topPriority": "未取得データを確認",
+        "topPriority": "回復を守りながら減量",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと4,452歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠が短いので、筋トレはフォーム重視で各種目2セットまで。夜は就寝前30分のスマホ時間を削る。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
@@ -6999,15 +7503,15 @@
           "weightKg": null,
           "bodyFatPercent": null,
           "sleepHours": -0.04,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 1059,
+          "activeEnergyKcal": -101
         },
         "sevenDay": {
           "sleepHours": 5.02,
-          "steps": 8370,
-          "activeEnergyKcal": 522,
-          "weightKg": 82.7,
-          "bodyFatPercent": 27.15
+          "steps": 5986,
+          "activeEnergyKcal": 446,
+          "weightKg": 82.38,
+          "bodyFatPercent": 27.13
         }
       }
     },
@@ -7067,15 +7571,15 @@
           "weightKg": null,
           "bodyFatPercent": null,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -1905,
+          "activeEnergyKcal": -44
         },
         "sevenDay": {
           "sleepHours": 5.02,
-          "steps": 6128,
-          "activeEnergyKcal": 436,
-          "weightKg": 82.63,
-          "bodyFatPercent": 27.5
+          "steps": 5887,
+          "activeEnergyKcal": 429,
+          "weightKg": 82.55,
+          "bodyFatPercent": 27.15
         }
       }
     },
@@ -7140,10 +7644,10 @@
         },
         "sevenDay": {
           "sleepHours": 5.02,
-          "steps": 5255,
-          "activeEnergyKcal": 415,
-          "weightKg": 82.5,
-          "bodyFatPercent": 27.2
+          "steps": 4343,
+          "activeEnergyKcal": 372,
+          "weightKg": 82.46,
+          "bodyFatPercent": 26.98
         }
       }
     },
@@ -7169,11 +7673,11 @@
       ],
       "metrics": {
         "sleepHours": 7.1674999999999995,
-        "steps": null,
-        "activeEnergyKcal": null,
-        "weightKg": null,
-        "bodyMassIndex": null,
-        "bodyFatPercent": null
+        "steps": 15231,
+        "activeEnergyKcal": 828,
+        "weightKg": 82.1,
+        "bodyMassIndex": 31.3,
+        "bodyFatPercent": 26.3
       },
       "average7": {
         "sleepHours": null,
@@ -7194,26 +7698,26 @@
         "kgToTarget": null
       },
       "coaching": {
-        "topPriority": "未取得データを確認",
+        "topPriority": "筋トレで体を締める",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数は基準クリア。今日は追加で追い込みすぎず、食事と筋トレの質を優先する。",
           "筋トレは週3回ペースを維持。今日は下半身・背中・体幹のどれかを20分だけ実行する。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
-          "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
+          "79.0kgまであと20.1kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
-          "weightKg": null,
-          "bodyFatPercent": null,
+          "weightKg": 0,
+          "bodyFatPercent": 0,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 12595,
+          "activeEnergyKcal": 476
         },
         "sevenDay": {
           "sleepHours": 5.74,
-          "steps": 2604,
-          "activeEnergyKcal": 331,
-          "weightKg": 82.3,
-          "bodyFatPercent": 26.87
+          "steps": 4632,
+          "activeEnergyKcal": 395,
+          "weightKg": 82.26,
+          "bodyFatPercent": 26.6
         }
       }
     },
@@ -7241,8 +7745,8 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 2177,
+        "activeEnergyKcal": 195,
         "weightKg": null,
         "bodyMassIndex": null,
         "bodyFatPercent": null
@@ -7268,7 +7772,7 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと5,823歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
@@ -7277,15 +7781,15 @@
           "weightKg": null,
           "bodyFatPercent": null,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -13054,
+          "activeEnergyKcal": -633
         },
         "sevenDay": {
           "sleepHours": 5.74,
-          "steps": 2140,
-          "activeEnergyKcal": 308,
-          "weightKg": 82.3,
-          "bodyFatPercent": 27.25
+          "steps": 4438,
+          "activeEnergyKcal": 369,
+          "weightKg": 82.25,
+          "bodyFatPercent": 26.73
         }
       }
     },
@@ -7311,8 +7815,8 @@
       ],
       "metrics": {
         "sleepHours": 5.376111111111111,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 2774,
+        "activeEnergyKcal": 254,
         "weightKg": null,
         "bodyMassIndex": null,
         "bodyFatPercent": null
@@ -7336,9 +7840,9 @@
         "kgToTarget": null
       },
       "coaching": {
-        "topPriority": "未取得データを確認",
+        "topPriority": "回復を守りながら減量",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと5,226歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠が短いので、筋トレはフォーム重視で各種目2セットまで。夜は就寝前30分のスマホ時間を削る。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
@@ -7346,16 +7850,16 @@
         "deltas": {
           "weightKg": null,
           "bodyFatPercent": null,
-          "sleepHours": -1.79,
-          "steps": null,
-          "activeEnergyKcal": null
+          "sleepHours": null,
+          "steps": 597,
+          "activeEnergyKcal": 59
         },
         "sevenDay": {
           "sleepHours": 5.65,
-          "steps": 2140,
-          "activeEnergyKcal": 308,
-          "weightKg": 82.3,
-          "bodyFatPercent": 27.25
+          "steps": 4357,
+          "activeEnergyKcal": 373,
+          "weightKg": 82.23,
+          "bodyFatPercent": 26.93
         }
       }
     },
@@ -7415,15 +7919,15 @@
           "weightKg": null,
           "bodyFatPercent": null,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -10,
+          "activeEnergyKcal": 8
         },
         "sevenDay": {
           "sleepHours": 5.85,
-          "steps": 2348,
-          "activeEnergyKcal": 293,
-          "weightKg": 82.3,
-          "bodyFatPercent": 27.47
+          "steps": 4396,
+          "activeEnergyKcal": 352,
+          "weightKg": 82.25,
+          "bodyFatPercent": 27.17
         }
       }
     },
@@ -7449,11 +7953,11 @@
       ],
       "metrics": {
         "sleepHours": 5.625,
-        "steps": null,
-        "activeEnergyKcal": null,
-        "weightKg": null,
-        "bodyMassIndex": null,
-        "bodyFatPercent": null
+        "steps": 2972,
+        "activeEnergyKcal": 362,
+        "weightKg": 82.3,
+        "bodyMassIndex": 31.4,
+        "bodyFatPercent": 27.9
       },
       "average7": {
         "sleepHours": null,
@@ -7474,26 +7978,26 @@
         "kgToTarget": null
       },
       "coaching": {
-        "topPriority": "未取得データを確認",
+        "topPriority": "回復を守りながら減量",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと5,028歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠が短いので、筋トレはフォーム重視で各種目2セットまで。夜は就寝前30分のスマホ時間を削る。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
-          "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
+          "79.0kgまであと20.3kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
-          "weightKg": null,
-          "bodyFatPercent": null,
+          "weightKg": 0,
+          "bodyFatPercent": 0,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 208,
+          "activeEnergyKcal": 100
         },
         "sevenDay": {
           "sleepHours": 6.06,
-          "steps": 2348,
-          "activeEnergyKcal": 293,
-          "weightKg": 82.3,
-          "bodyFatPercent": 27.47
+          "steps": 4314,
+          "activeEnergyKcal": 360,
+          "weightKg": 82.26,
+          "bodyFatPercent": 27.32
         }
       }
     },
@@ -7521,8 +8025,8 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 8807,
+        "activeEnergyKcal": 432,
         "weightKg": null,
         "bodyMassIndex": null,
         "bodyFatPercent": null
@@ -7548,7 +8052,7 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数は基準クリア。今日は追加で追い込みすぎず、食事と筋トレの質を優先する。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
@@ -7557,13 +8061,13 @@
           "weightKg": null,
           "bodyFatPercent": null,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 5835,
+          "activeEnergyKcal": 70
         },
         "sevenDay": {
           "sleepHours": 6.06,
-          "steps": 2700,
-          "activeEnergyKcal": 307,
+          "steps": 5337,
+          "activeEnergyKcal": 384,
           "weightKg": 82.2,
           "bodyFatPercent": 27.1
         }
@@ -7625,15 +8129,15 @@
           "weightKg": null,
           "bodyFatPercent": null,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -932,
+          "activeEnergyKcal": 15
         },
         "sevenDay": {
           "sleepHours": 6.06,
-          "steps": 5320,
-          "activeEnergyKcal": 355,
-          "weightKg": 81.95,
-          "bodyFatPercent": 27.75
+          "steps": 6086,
+          "activeEnergyKcal": 397,
+          "weightKg": 82.07,
+          "bodyFatPercent": 27.42
         }
       }
     },
@@ -7661,11 +8165,11 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
-        "weightKg": null,
-        "bodyMassIndex": null,
-        "bodyFatPercent": null
+        "steps": 2745,
+        "activeEnergyKcal": 351,
+        "weightKg": 81.6,
+        "bodyMassIndex": 31.1,
+        "bodyFatPercent": 27.6
       },
       "average7": {
         "sleepHours": null,
@@ -7688,22 +8192,22 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと5,255歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
-          "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
+          "79.0kgまであと19.6kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
-          "weightKg": null,
-          "bodyFatPercent": null,
+          "weightKg": 0,
+          "bodyFatPercent": 0,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -5130,
+          "activeEnergyKcal": -96
         },
         "sevenDay": {
           "sleepHours": 5.5,
-          "steps": 5320,
-          "activeEnergyKcal": 355,
+          "steps": 4302,
+          "activeEnergyKcal": 329,
           "weightKg": 81.95,
           "bodyFatPercent": 27.75
         }
@@ -7765,15 +8269,15 @@
           "weightKg": 0.2,
           "bodyFatPercent": -0.8,
           "sleepHours": null,
-          "steps": -3449.5,
-          "activeEnergyKcal": -272
+          "steps": 1680.5,
+          "activeEnergyKcal": -176
         },
         "sevenDay": {
           "sleepHours": 5.5,
-          "steps": 5022,
-          "activeEnergyKcal": 295,
-          "weightKg": 81.9,
-          "bodyFatPercent": 27.43
+          "steps": 4623,
+          "activeEnergyKcal": 326,
+          "weightKg": 81.92,
+          "bodyFatPercent": 27.56
         }
       }
     },
@@ -7836,10 +8340,10 @@
         },
         "sevenDay": {
           "sleepHours": 5.29,
-          "steps": 4459,
-          "activeEnergyKcal": 273,
+          "steps": 4623,
+          "activeEnergyKcal": 319,
           "weightKg": 81.93,
-          "bodyFatPercent": 27.38
+          "bodyFatPercent": 27.5
         }
       }
     },
@@ -7904,10 +8408,10 @@
         },
         "sevenDay": {
           "sleepHours": 5.29,
-          "steps": 4354,
-          "activeEnergyKcal": 241,
-          "weightKg": 81.68,
-          "bodyFatPercent": 27.1
+          "steps": 4563,
+          "activeEnergyKcal": 301,
+          "weightKg": 81.77,
+          "bodyFatPercent": 27.32
         }
       }
     },
@@ -7970,10 +8474,10 @@
         },
         "sevenDay": {
           "sleepHours": 4.86,
-          "steps": 4179,
-          "activeEnergyKcal": 262,
-          "weightKg": 81.7,
-          "bodyFatPercent": 27.36
+          "steps": 4635,
+          "activeEnergyKcal": 299,
+          "weightKg": 81.68,
+          "bodyFatPercent": 27.4
         }
       }
     },
@@ -8001,11 +8505,11 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
-        "weightKg": null,
-        "bodyMassIndex": null,
-        "bodyFatPercent": null
+        "steps": 3072,
+        "activeEnergyKcal": 536,
+        "weightKg": 81.8,
+        "bodyMassIndex": 31.2,
+        "bodyFatPercent": 28.4
       },
       "average7": {
         "sleepHours": null,
@@ -8028,24 +8532,24 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと4,928歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
-          "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
-          "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
+          "体脂肪率は高め。主食を抜くより、毎食たんぱく質を先に食べて間食を1回減らす。",
+          "79.0kgまであと19.8kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
-          "weightKg": null,
-          "bodyFatPercent": null,
+          "weightKg": 0,
+          "bodyFatPercent": 0,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -406.39,
+          "activeEnergyKcal": 192
         },
         "sevenDay": {
           "sleepHours": 4.86,
-          "steps": 4179,
-          "activeEnergyKcal": 262,
+          "steps": 3816,
+          "activeEnergyKcal": 314,
           "weightKg": 81.7,
-          "bodyFatPercent": 27.36
+          "bodyFatPercent": 27.54
         }
       }
     },
@@ -8105,15 +8609,15 @@
           "weightKg": -0.6,
           "bodyFatPercent": -1,
           "sleepHours": null,
-          "steps": 1749.11,
-          "activeEnergyKcal": 88
+          "steps": 2155.5,
+          "activeEnergyKcal": -104
         },
         "sevenDay": {
           "sleepHours": 4.86,
-          "steps": 3649,
-          "activeEnergyKcal": 259,
-          "weightKg": 81.62,
-          "bodyFatPercent": 27.32
+          "steps": 3438,
+          "activeEnergyKcal": 311,
+          "weightKg": 81.64,
+          "bodyFatPercent": 27.51
         }
       }
     },
@@ -8178,10 +8682,10 @@
         },
         "sevenDay": {
           "sleepHours": 4.86,
-          "steps": 3500,
-          "activeEnergyKcal": 278,
-          "weightKg": 81.53,
-          "bodyFatPercent": 27.38
+          "steps": 3439,
+          "activeEnergyKcal": 315,
+          "weightKg": 81.57,
+          "bodyFatPercent": 27.53
         }
       }
     },
@@ -8209,11 +8713,11 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
-        "weightKg": null,
-        "bodyMassIndex": null,
-        "bodyFatPercent": null
+        "steps": 5104,
+        "activeEnergyKcal": 450,
+        "weightKg": 81.1,
+        "bodyMassIndex": 30.9,
+        "bodyFatPercent": 27.7
       },
       "average7": {
         "sleepHours": null,
@@ -8236,24 +8740,24 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと2,896歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
-          "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
+          "79.0kgまであと19.1kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
-          "weightKg": null,
-          "bodyFatPercent": null,
+          "weightKg": 0,
+          "bodyFatPercent": 0,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 2348,
+          "activeEnergyKcal": 75
         },
         "sevenDay": {
           "sleepHours": 4.86,
-          "steps": 3315,
-          "activeEnergyKcal": 299,
-          "weightKg": 81.48,
-          "bodyFatPercent": 27.5
+          "steps": 3536,
+          "activeEnergyKcal": 354,
+          "weightKg": 81.47,
+          "bodyFatPercent": 27.66
         }
       }
     },
@@ -8281,8 +8785,8 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 12726,
+        "activeEnergyKcal": 493,
         "weightKg": null,
         "bodyMassIndex": null,
         "bodyFatPercent": null
@@ -8308,7 +8812,7 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数は基準クリア。今日は追加で追い込みすぎず、食事と筋トレの質を優先する。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
@@ -8317,15 +8821,15 @@
           "weightKg": null,
           "bodyFatPercent": null,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 7622,
+          "activeEnergyKcal": 43
         },
         "sevenDay": {
           "sleepHours": 4.75,
-          "steps": 3451,
-          "activeEnergyKcal": 322,
-          "weightKg": 81.35,
-          "bodyFatPercent": 27.58
+          "steps": 4958,
+          "activeEnergyKcal": 395,
+          "weightKg": 81.38,
+          "bodyFatPercent": 27.73
         }
       }
     },
@@ -8382,18 +8886,18 @@
           "79.0kgまであと20.6kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
-          "weightKg": 1.5,
-          "bodyFatPercent": 0.4,
+          "weightKg": null,
+          "bodyFatPercent": null,
           "sleepHours": null,
-          "steps": -1037,
-          "activeEnergyKcal": -225
+          "steps": -11007,
+          "activeEnergyKcal": -343
         },
         "sevenDay": {
           "sleepHours": 4.75,
-          "steps": 3295,
-          "activeEnergyKcal": 325,
-          "weightKg": 81.68,
-          "bodyFatPercent": 27.9
+          "steps": 4869,
+          "activeEnergyKcal": 397,
+          "weightKg": 81.6,
+          "bodyFatPercent": 27.95
         }
       }
     },
@@ -8421,11 +8925,11 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
-        "weightKg": null,
-        "bodyMassIndex": null,
-        "bodyFatPercent": null
+        "steps": 15014,
+        "activeEnergyKcal": 709,
+        "weightKg": 82.6,
+        "bodyMassIndex": 31.5,
+        "bodyFatPercent": 28.1
       },
       "average7": {
         "sleepHours": null,
@@ -8448,24 +8952,24 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数は基準クリア。今日は追加で追い込みすぎず、食事と筋トレの質を優先する。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
-          "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
-          "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
+          "体脂肪率は高め。主食を抜くより、毎食たんぱく質を先に食べて間食を1回減らす。",
+          "79.0kgまであと20.6kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
-          "weightKg": null,
-          "bodyFatPercent": null,
+          "weightKg": 0,
+          "bodyFatPercent": 0,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 13295,
+          "activeEnergyKcal": 559
         },
         "sevenDay": {
           "sleepHours": null,
-          "steps": 3234,
-          "activeEnergyKcal": 319,
-          "weightKg": 81.63,
-          "bodyFatPercent": 27.73
+          "steps": 6517,
+          "activeEnergyKcal": 449,
+          "weightKg": 81.73,
+          "bodyFatPercent": 27.9
         }
       }
     },
@@ -8493,8 +8997,8 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 6524,
+        "activeEnergyKcal": 406,
         "weightKg": null,
         "bodyMassIndex": null,
         "bodyFatPercent": null
@@ -8520,7 +9024,7 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと1,476歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
@@ -8529,15 +9033,15 @@
           "weightKg": null,
           "bodyFatPercent": null,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -8490,
+          "activeEnergyKcal": -303
         },
         "sevenDay": {
           "sleepHours": null,
-          "steps": 3234,
-          "activeEnergyKcal": 319,
-          "weightKg": 81.63,
-          "bodyFatPercent": 27.73
+          "steps": 7010,
+          "activeEnergyKcal": 431,
+          "weightKg": 81.72,
+          "bodyFatPercent": 27.8
         }
       }
     },
@@ -8565,8 +9069,8 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 7058,
+        "activeEnergyKcal": 517,
         "weightKg": null,
         "bodyMassIndex": null,
         "bodyFatPercent": null
@@ -8592,7 +9096,7 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと942歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
@@ -8601,13 +9105,13 @@
           "weightKg": null,
           "bodyFatPercent": null,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 534,
+          "activeEnergyKcal": 111
         },
         "sevenDay": {
           "sleepHours": null,
-          "steps": 2238,
-          "activeEnergyKcal": 263,
+          "steps": 7272,
+          "activeEnergyKcal": 443,
           "weightKg": 81.85,
           "bodyFatPercent": 27.9
         }
@@ -8637,8 +9141,8 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 2439,
+        "activeEnergyKcal": 345,
         "weightKg": null,
         "bodyMassIndex": null,
         "bodyFatPercent": null
@@ -8664,7 +9168,7 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと5,561歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
@@ -8673,15 +9177,15 @@
           "weightKg": null,
           "bodyFatPercent": null,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -4619,
+          "activeEnergyKcal": -172
         },
         "sevenDay": {
           "sleepHours": null,
-          "steps": 1719,
-          "activeEnergyKcal": 150,
-          "weightKg": 82.6,
-          "bodyFatPercent": 28.1
+          "steps": 7226,
+          "activeEnergyKcal": 439,
+          "weightKg": 82.1,
+          "bodyFatPercent": 27.97
         }
       }
     },
@@ -8707,8 +9211,8 @@
       ],
       "metrics": {
         "sleepHours": 2.500555555555555,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 4194,
+        "activeEnergyKcal": 373,
         "weightKg": null,
         "bodyMassIndex": null,
         "bodyFatPercent": null
@@ -8732,9 +9236,9 @@
         "kgToTarget": null
       },
       "coaching": {
-        "topPriority": "未取得データを確認",
+        "topPriority": "回復を守りながら減量",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと3,806歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠が短いので、筋トレはフォーム重視で各種目2セットまで。夜は就寝前30分のスマホ時間を削る。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
@@ -8743,13 +9247,13 @@
           "weightKg": null,
           "bodyFatPercent": null,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 1755,
+          "activeEnergyKcal": 28
         },
         "sevenDay": {
           "sleepHours": 2.5,
-          "steps": 1719,
-          "activeEnergyKcal": 150,
+          "steps": 7096,
+          "activeEnergyKcal": 428,
           "weightKg": 82.6,
           "bodyFatPercent": 28.1
         }
@@ -8779,8 +9283,8 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 3643,
+        "activeEnergyKcal": 276,
         "weightKg": null,
         "bodyMassIndex": null,
         "bodyFatPercent": null
@@ -8806,7 +9310,7 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと4,357歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
@@ -8815,13 +9319,13 @@
           "weightKg": null,
           "bodyFatPercent": null,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -551,
+          "activeEnergyKcal": -97
         },
         "sevenDay": {
           "sleepHours": 2.5,
-          "steps": 1719,
-          "activeEnergyKcal": 150,
+          "steps": 5799,
+          "activeEnergyKcal": 397,
           "weightKg": 82.6,
           "bodyFatPercent": 28.1
         }
@@ -8880,16 +9384,16 @@
         "deltas": {
           "weightKg": null,
           "bodyFatPercent": null,
-          "sleepHours": 2.04,
-          "steps": null,
-          "activeEnergyKcal": null
+          "sleepHours": null,
+          "steps": 1214.5,
+          "activeEnergyKcal": 152
         },
         "sevenDay": {
           "sleepHours": 3.52,
-          "steps": 4858,
-          "activeEnergyKcal": 428,
-          "weightKg": 82.7,
-          "bodyFatPercent": 27.4
+          "steps": 6247,
+          "activeEnergyKcal": 436,
+          "weightKg": 82.65,
+          "bodyFatPercent": 27.75
         }
       }
     },
@@ -8952,8 +9456,8 @@
         },
         "sevenDay": {
           "sleepHours": 4.47,
-          "steps": 5554,
-          "activeEnergyKcal": 429,
+          "steps": 4995,
+          "activeEnergyKcal": 396,
           "weightKg": 82.65,
           "bodyFatPercent": 27.95
         }
@@ -9018,8 +9522,8 @@
         },
         "sevenDay": {
           "sleepHours": 4.42,
-          "steps": 6997,
-          "activeEnergyKcal": 461,
+          "steps": 5475,
+          "activeEnergyKcal": 413,
           "weightKg": 82.6,
           "bodyFatPercent": 27.63
         }
@@ -9049,11 +9553,11 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
-        "weightKg": null,
-        "bodyMassIndex": null,
-        "bodyFatPercent": null
+        "steps": 4941,
+        "activeEnergyKcal": 436,
+        "weightKg": 82.5,
+        "bodyMassIndex": 31.4,
+        "bodyFatPercent": 27
       },
       "average7": {
         "sleepHours": null,
@@ -9076,24 +9580,24 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと3,059歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
-          "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
+          "79.0kgまであと20.5kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
-          "weightKg": null,
-          "bodyFatPercent": null,
+          "weightKg": 0,
+          "bodyFatPercent": 0,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -4943,
+          "activeEnergyKcal": -89
         },
         "sevenDay": {
           "sleepHours": 4.42,
-          "steps": 6997,
-          "activeEnergyKcal": 461,
-          "weightKg": 82.6,
-          "bodyFatPercent": 27.63
+          "steps": 5173,
+          "activeEnergyKcal": 402,
+          "weightKg": 82.58,
+          "bodyFatPercent": 27.48
         }
       }
     },
@@ -9153,15 +9657,15 @@
           "weightKg": -0.8,
           "bodyFatPercent": 0.7,
           "sleepHours": null,
-          "steps": -2191,
-          "activeEnergyKcal": 74
+          "steps": 2752,
+          "activeEnergyKcal": 163
         },
         "sevenDay": {
           "sleepHours": 4.42,
-          "steps": 7171,
-          "activeEnergyKcal": 495,
-          "weightKg": 82.38,
-          "bodyFatPercent": 27.65
+          "steps": 5923,
+          "activeEnergyKcal": 438,
+          "weightKg": 82.4,
+          "bodyFatPercent": 27.52
         }
       }
     },
@@ -9226,10 +9730,10 @@
         },
         "sevenDay": {
           "sleepHours": 5.06,
-          "steps": 6884,
-          "activeEnergyKcal": 439,
-          "weightKg": 82.62,
-          "bodyFatPercent": 28
+          "steps": 6143,
+          "activeEnergyKcal": 415,
+          "weightKg": 82.6,
+          "bodyFatPercent": 27.83
         }
       }
     },
@@ -9292,10 +9796,10 @@
         },
         "sevenDay": {
           "sleepHours": 5.72,
-          "steps": 7015,
+          "steps": 6719,
           "activeEnergyKcal": 432,
           "weightKg": 82.53,
-          "bodyFatPercent": 27.6
+          "bodyFatPercent": 27.51
         }
       }
     },
@@ -9323,11 +9827,11 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
-        "weightKg": null,
-        "bodyMassIndex": null,
-        "bodyFatPercent": null
+        "steps": 2684,
+        "activeEnergyKcal": 310,
+        "weightKg": 82.1,
+        "bodyMassIndex": 31.3,
+        "bodyFatPercent": 25.6
       },
       "average7": {
         "sleepHours": null,
@@ -9350,24 +9854,24 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと5,316歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
-          "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
+          "79.0kgまであと20.1kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
-          "weightKg": null,
-          "bodyFatPercent": null,
+          "weightKg": 0,
+          "bodyFatPercent": 0,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -4985,
+          "activeEnergyKcal": -85
         },
         "sevenDay": {
           "sleepHours": 6.11,
-          "steps": 7446,
-          "activeEnergyKcal": 432,
-          "weightKg": 82.5,
-          "bodyFatPercent": 27.64
+          "steps": 6408,
+          "activeEnergyKcal": 415,
+          "weightKg": 82.44,
+          "bodyFatPercent": 27.26
         }
       }
     },
@@ -9427,15 +9931,15 @@
           "weightKg": 0.4,
           "bodyFatPercent": 1.1,
           "sleepHours": null,
-          "steps": -4590,
-          "activeEnergyKcal": -165
+          "steps": 395,
+          "activeEnergyKcal": -80
         },
         "sevenDay": {
           "sleepHours": 5.98,
-          "steps": 6812,
-          "activeEnergyKcal": 393,
-          "weightKg": 82.48,
-          "bodyFatPercent": 27.28
+          "steps": 5955,
+          "activeEnergyKcal": 387,
+          "weightKg": 82.43,
+          "bodyFatPercent": 27
         }
       }
     },
@@ -9500,10 +10004,10 @@
         },
         "sevenDay": {
           "sleepHours": 7.71,
-          "steps": 6944,
-          "activeEnergyKcal": 410,
-          "weightKg": 82.62,
-          "bodyFatPercent": 27.48
+          "steps": 6049,
+          "activeEnergyKcal": 400,
+          "weightKg": 82.53,
+          "bodyFatPercent": 27.14
         }
       }
     },
@@ -9568,10 +10072,10 @@
         },
         "sevenDay": {
           "sleepHours": 7.71,
-          "steps": 6362,
-          "activeEnergyKcal": 362,
-          "weightKg": 82.5,
-          "bodyFatPercent": 27.17
+          "steps": 5837,
+          "activeEnergyKcal": 355,
+          "weightKg": 82.44,
+          "bodyFatPercent": 26.94
         }
       }
     },
@@ -9599,11 +10103,11 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
-        "weightKg": null,
-        "bodyMassIndex": null,
-        "bodyFatPercent": null
+        "steps": 3316,
+        "activeEnergyKcal": 338,
+        "weightKg": 81.9,
+        "bodyMassIndex": 31.2,
+        "bodyFatPercent": 25.6
       },
       "average7": {
         "sleepHours": null,
@@ -9626,24 +10130,24 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと4,684歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
-          "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
+          "79.0kgまであと19.9kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
-          "weightKg": null,
-          "bodyFatPercent": null,
+          "weightKg": 0,
+          "bodyFatPercent": 0,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -137,
+          "activeEnergyKcal": 215
         },
         "sevenDay": {
           "sleepHours": 7.71,
-          "steps": 6096,
-          "activeEnergyKcal": 315,
-          "weightKg": 82.66,
-          "bodyFatPercent": 27.06
+          "steps": 5211,
+          "activeEnergyKcal": 318,
+          "weightKg": 82.47,
+          "bodyFatPercent": 26.64
         }
       }
     },
@@ -9671,8 +10175,8 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 11061,
+        "activeEnergyKcal": 686,
         "weightKg": null,
         "bodyMassIndex": null,
         "bodyFatPercent": null
@@ -9698,7 +10202,7 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数は基準クリア。今日は追加で追い込みすぎず、食事と筋トレの質を優先する。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
@@ -9707,15 +10211,15 @@
           "weightKg": null,
           "bodyFatPercent": null,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 7745,
+          "activeEnergyKcal": 348
         },
         "sevenDay": {
           "sleepHours": 7.71,
-          "steps": 6186,
-          "activeEnergyKcal": 340,
-          "weightKg": 82.43,
-          "bodyFatPercent": 26.48
+          "steps": 5972,
+          "activeEnergyKcal": 385,
+          "weightKg": 82.28,
+          "bodyFatPercent": 26.18
         }
       }
     },
@@ -9727,8 +10231,8 @@
       "missing": [],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 9367,
+        "activeEnergyKcal": 505,
         "weightKg": null,
         "bodyMassIndex": null,
         "bodyFatPercent": null
@@ -9754,7 +10258,7 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数は基準クリア。今日は追加で追い込みすぎず、食事と筋トレの質を優先する。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
@@ -9763,15 +10267,71 @@
           "weightKg": null,
           "bodyFatPercent": null,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -1694,
+          "activeEnergyKcal": -181
         },
         "sevenDay": {
           "sleepHours": null,
-          "steps": 5692,
-          "activeEnergyKcal": 322,
-          "weightKg": 82.53,
-          "bodyFatPercent": 26.77
+          "steps": 6215,
+          "activeEnergyKcal": 401,
+          "weightKg": 82.32,
+          "bodyFatPercent": 26.3
+        }
+      }
+    },
+    {
+      "date": "2026-11-02",
+      "status": "unknown",
+      "bodyCompositionDate": null,
+      "readiness": null,
+      "missing": [],
+      "metrics": {
+        "sleepHours": null,
+        "steps": 11807,
+        "activeEnergyKcal": 668,
+        "weightKg": 82.3,
+        "bodyMassIndex": 31.4,
+        "bodyFatPercent": 26.5
+      },
+      "average7": {
+        "sleepHours": null,
+        "steps": null,
+        "activeEnergyKcal": null,
+        "weightKg": null,
+        "bodyFatPercent": null
+      },
+      "diffFromAverage7": {
+        "sleepHours": null,
+        "steps": null,
+        "activeEnergyKcal": null,
+        "weightKg": null,
+        "bodyFatPercent": null
+      },
+      "goal": {
+        "weightTargetKg": 62,
+        "kgToTarget": null
+      },
+      "coaching": {
+        "topPriority": "未取得データを確認",
+        "actions": [
+          "歩数は基準クリア。今日は追加で追い込みすぎず、食事と筋トレの質を優先する。",
+          "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
+          "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
+          "79.0kgまであと20.3kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
+        ],
+        "deltas": {
+          "weightKg": null,
+          "bodyFatPercent": null,
+          "sleepHours": null,
+          "steps": 2440,
+          "activeEnergyKcal": 163
+        },
+        "sevenDay": {
+          "sleepHours": null,
+          "steps": 7518,
+          "activeEnergyKcal": 452,
+          "weightKg": 82.36,
+          "bodyFatPercent": 26.48
         }
       }
     },
@@ -9828,18 +10388,18 @@
           "79.0kgまであと21.3kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
-          "weightKg": 1.4,
-          "bodyFatPercent": 2,
+          "weightKg": 1,
+          "bodyFatPercent": 1.1,
           "sleepHours": null,
-          "steps": 4832.5,
-          "activeEnergyKcal": 463
+          "steps": -3521.5,
+          "activeEnergyKcal": -82
         },
         "sevenDay": {
           "sleepHours": null,
-          "steps": 6340,
-          "activeEnergyKcal": 388,
-          "weightKg": 82.73,
-          "bodyFatPercent": 26.98
+          "steps": 8262,
+          "activeEnergyKcal": 503,
+          "weightKg": 82.52,
+          "bodyFatPercent": 26.66
         }
       }
     },
@@ -9902,10 +10462,10 @@
         },
         "sevenDay": {
           "sleepHours": 3.83,
-          "steps": 7623,
-          "activeEnergyKcal": 503,
-          "weightKg": 82.8,
-          "bodyFatPercent": 27.03
+          "steps": 7929,
+          "activeEnergyKcal": 514,
+          "weightKg": 82.44,
+          "bodyFatPercent": 26.44
         }
       }
     },
@@ -9933,11 +10493,11 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
-        "weightKg": null,
-        "bodyMassIndex": null,
-        "bodyFatPercent": null
+        "steps": 3212,
+        "activeEnergyKcal": 353,
+        "weightKg": 82.8,
+        "bodyMassIndex": 31.6,
+        "bodyFatPercent": 26.9
       },
       "average7": {
         "sleepHours": null,
@@ -9960,23 +10520,23 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと4,788歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
-          "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
+          "79.0kgまであと20.8kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
-          "weightKg": null,
-          "bodyFatPercent": null,
+          "weightKg": 0,
+          "bodyFatPercent": 0,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -4999.5,
+          "activeEnergyKcal": -338
         },
         "sevenDay": {
           "sleepHours": 3.83,
-          "steps": 6650,
-          "activeEnergyKcal": 467,
-          "weightKg": 82.67,
+          "steps": 7894,
+          "activeEnergyKcal": 547,
+          "weightKg": 82.62,
           "bodyFatPercent": 26.7
         }
       }
@@ -10037,15 +10597,15 @@
           "weightKg": 0,
           "bodyFatPercent": 0.3,
           "sleepHours": null,
-          "steps": -5613.5,
-          "activeEnergyKcal": -317
+          "steps": -614,
+          "activeEnergyKcal": 21
         },
         "sevenDay": {
           "sleepHours": 3.83,
-          "steps": 6365,
-          "activeEnergyKcal": 550,
-          "weightKg": 82.97,
-          "bodyFatPercent": 27.23
+          "steps": 7792,
+          "activeEnergyKcal": 552,
+          "weightKg": 82.8,
+          "bodyFatPercent": 27.02
         }
       }
     },
@@ -10108,10 +10668,10 @@
         },
         "sevenDay": {
           "sleepHours": 4.98,
-          "steps": 5747,
+          "steps": 6768,
           "activeEnergyKcal": 508,
-          "weightKg": 82.98,
-          "bodyFatPercent": 27.45
+          "weightKg": 82.83,
+          "bodyFatPercent": 27.2
         }
       }
     },
@@ -10137,11 +10697,11 @@
       ],
       "metrics": {
         "sleepHours": 5.5008333333333335,
-        "steps": null,
-        "activeEnergyKcal": null,
-        "weightKg": null,
-        "bodyMassIndex": null,
-        "bodyFatPercent": null
+        "steps": 2813,
+        "activeEnergyKcal": 263,
+        "weightKg": 83,
+        "bodyMassIndex": 31.6,
+        "bodyFatPercent": 28.1
       },
       "average7": {
         "sleepHours": null,
@@ -10162,26 +10722,26 @@
         "kgToTarget": null
       },
       "coaching": {
-        "topPriority": "未取得データを確認",
+        "topPriority": "回復を守りながら減量",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと5,187歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠が短いので、筋トレはフォーム重視で各種目2セットまで。夜は就寝前30分のスマホ時間を削る。",
-          "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
-          "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
+          "体脂肪率は高め。主食を抜くより、毎食たんぱく質を先に食べて間食を1回減らす。",
+          "79.0kgまであと21.0kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
-          "weightKg": null,
-          "bodyFatPercent": null,
+          "weightKg": 0,
+          "bodyFatPercent": 0,
           "sleepHours": -0.62,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -1080,
+          "activeEnergyKcal": -118
         },
         "sevenDay": {
           "sleepHours": 5.15,
-          "steps": 5747,
-          "activeEnergyKcal": 508,
-          "weightKg": 82.98,
-          "bodyFatPercent": 27.45
+          "steps": 5831,
+          "activeEnergyKcal": 474,
+          "weightKg": 82.86,
+          "bodyFatPercent": 27.33
         }
       }
     },
@@ -10207,8 +10767,8 @@
       ],
       "metrics": {
         "sleepHours": 6,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 2420,
+        "activeEnergyKcal": 355,
         "weightKg": null,
         "bodyMassIndex": null,
         "bodyFatPercent": null
@@ -10232,9 +10792,9 @@
         "kgToTarget": null
       },
       "coaching": {
-        "topPriority": "未取得データを確認",
+        "topPriority": "活動量を戻す",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと5,580歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "筋トレは週3回ペースを維持。今日は下半身・背中・体幹のどれかを20分だけ実行する。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
@@ -10243,15 +10803,15 @@
           "weightKg": null,
           "bodyFatPercent": null,
           "sleepHours": 0.5,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -393,
+          "activeEnergyKcal": 92
         },
         "sevenDay": {
           "sleepHours": 5.36,
-          "steps": 5747,
-          "activeEnergyKcal": 508,
-          "weightKg": 82.98,
-          "bodyFatPercent": 27.45
+          "steps": 4490,
+          "activeEnergyKcal": 429,
+          "weightKg": 82.95,
+          "bodyFatPercent": 27.47
         }
       }
     },
@@ -10311,15 +10871,15 @@
           "weightKg": null,
           "bodyFatPercent": null,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 1263.5,
+          "activeEnergyKcal": -7
         },
         "sevenDay": {
           "sleepHours": 5.36,
-          "steps": 4597,
-          "activeEnergyKcal": 449,
+          "steps": 3833,
+          "activeEnergyKcal": 395,
           "weightKg": 82.9,
-          "bodyFatPercent": 27.62
+          "bodyFatPercent": 27.58
         }
       }
     },
@@ -10347,11 +10907,11 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
-        "weightKg": null,
-        "bodyMassIndex": null,
-        "bodyFatPercent": null
+        "steps": 13089,
+        "activeEnergyKcal": 558,
+        "weightKg": 83,
+        "bodyMassIndex": 31.6,
+        "bodyFatPercent": 28.3
       },
       "average7": {
         "sleepHours": null,
@@ -10374,24 +10934,24 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数は基準クリア。今日は追加で追い込みすぎず、食事と筋トレの質を優先する。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
-          "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
-          "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
+          "体脂肪率は高め。主食を抜くより、毎食たんぱく質を先に食べて間食を1回減らす。",
+          "79.0kgまであと21.0kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
-          "weightKg": null,
-          "bodyFatPercent": null,
+          "weightKg": 0,
+          "bodyFatPercent": 0,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 9405.5,
+          "activeEnergyKcal": 210
         },
         "sevenDay": {
           "sleepHours": 5.88,
-          "steps": 3392,
-          "activeEnergyKcal": 368,
+          "steps": 4530,
+          "activeEnergyKcal": 376,
           "weightKg": 82.93,
-          "bodyFatPercent": 27.87
+          "bodyFatPercent": 27.82
         }
       }
     },
@@ -10419,8 +10979,8 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 3137,
+        "activeEnergyKcal": 434,
         "weightKg": null,
         "bodyMassIndex": null,
         "bodyFatPercent": null
@@ -10446,7 +11006,7 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと4,863歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
@@ -10455,15 +11015,15 @@
           "weightKg": null,
           "bodyFatPercent": null,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -9952,
+          "activeEnergyKcal": -124
         },
         "sevenDay": {
           "sleepHours": 5.88,
-          "steps": 3392,
-          "activeEnergyKcal": 368,
-          "weightKg": 82.93,
-          "bodyFatPercent": 27.87
+          "steps": 4519,
+          "activeEnergyKcal": 388,
+          "weightKg": 82.96,
+          "bodyFatPercent": 28
         }
       }
     },
@@ -10489,8 +11049,8 @@
       ],
       "metrics": {
         "sleepHours": 6.416944444444444,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 18415,
+        "activeEnergyKcal": 783,
         "weightKg": null,
         "bodyMassIndex": null,
         "bodyFatPercent": null
@@ -10514,9 +11074,9 @@
         "kgToTarget": null
       },
       "coaching": {
-        "topPriority": "未取得データを確認",
+        "topPriority": "筋トレで体を締める",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数は基準クリア。今日は追加で追い込みすぎず、食事と筋トレの質を優先する。",
           "筋トレは週3回ペースを維持。今日は下半身・背中・体幹のどれかを20分だけ実行する。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
@@ -10525,13 +11085,13 @@
           "weightKg": null,
           "bodyFatPercent": null,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 15278,
+          "activeEnergyKcal": 349
         },
         "sevenDay": {
           "sleepHours": 6.01,
-          "steps": 3788,
-          "activeEnergyKcal": 365,
+          "steps": 6779,
+          "activeEnergyKcal": 446,
           "weightKg": 83,
           "bodyFatPercent": 28.2
         }
@@ -10561,8 +11121,8 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 4900,
+        "activeEnergyKcal": 332,
         "weightKg": null,
         "bodyMassIndex": null,
         "bodyFatPercent": null
@@ -10588,7 +11148,7 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと3,100歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
@@ -10597,15 +11157,15 @@
           "weightKg": null,
           "bodyFatPercent": null,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -13515,
+          "activeEnergyKcal": -451
         },
         "sevenDay": {
           "sleepHours": 5.97,
-          "steps": 3684,
-          "activeEnergyKcal": 348,
+          "steps": 6923,
+          "activeEnergyKcal": 439,
           "weightKg": 83,
-          "bodyFatPercent": 28.3
+          "bodyFatPercent": 28.23
         }
       }
     },
@@ -10665,15 +11225,15 @@
           "weightKg": null,
           "bodyFatPercent": null,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 4694.5,
+          "activeEnergyKcal": 0
         },
         "sevenDay": {
           "sleepHours": 6.21,
-          "steps": 6639,
-          "activeEnergyKcal": 340,
-          "weightKg": 83.6,
-          "bodyFatPercent": 28.25
+          "steps": 7891,
+          "activeEnergyKcal": 449,
+          "weightKg": 83.4,
+          "bodyFatPercent": 28.27
         }
       }
     },
@@ -10738,10 +11298,10 @@
         },
         "sevenDay": {
           "sleepHours": 6.42,
-          "steps": 5920,
-          "activeEnergyKcal": 353,
-          "weightKg": 83.83,
-          "bodyFatPercent": 28.5
+          "steps": 8186,
+          "activeEnergyKcal": 452,
+          "weightKg": 83.63,
+          "bodyFatPercent": 28.45
         }
       }
     },
@@ -10769,11 +11329,11 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
-        "weightKg": null,
-        "bodyMassIndex": null,
-        "bodyFatPercent": null
+        "steps": 2161,
+        "activeEnergyKcal": 353,
+        "weightKg": 84.3,
+        "bodyMassIndex": 32.1,
+        "bodyFatPercent": 29
       },
       "average7": {
         "sleepHours": null,
@@ -10796,24 +11356,24 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと5,839歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
-          "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
-          "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
+          "体脂肪率は高め。主食を抜くより、毎食たんぱく質を先に食べて間食を1回減らす。",
+          "79.0kgまであと22.3kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
-          "weightKg": null,
-          "bodyFatPercent": null,
+          "weightKg": 0,
+          "bodyFatPercent": 0,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -2322,
+          "activeEnergyKcal": -26
         },
         "sevenDay": {
           "sleepHours": 6.42,
-          "steps": 7039,
-          "activeEnergyKcal": 356,
-          "weightKg": 84.25,
-          "bodyFatPercent": 28.6
+          "steps": 7969,
+          "activeEnergyKcal": 453,
+          "weightKg": 83.95,
+          "bodyFatPercent": 28.63
         }
       }
     },
@@ -10873,15 +11433,15 @@
           "weightKg": -0.5,
           "bodyFatPercent": -0.5,
           "sleepHours": null,
-          "steps": 3056.28,
-          "activeEnergyKcal": 20
+          "steps": 5378.28,
+          "activeEnergyKcal": 46
         },
         "sevenDay": {
           "sleepHours": 6.42,
-          "steps": 7206,
-          "activeEnergyKcal": 370,
-          "weightKg": 84.1,
-          "bodyFatPercent": 28.57
+          "steps": 7176,
+          "activeEnergyKcal": 430,
+          "weightKg": 84.15,
+          "bodyFatPercent": 28.68
         }
       }
     },
@@ -10946,10 +11506,10 @@
         },
         "sevenDay": {
           "sleepHours": 6.42,
-          "steps": 5872,
-          "activeEnergyKcal": 329,
-          "weightKg": 83.83,
-          "bodyFatPercent": 28.33
+          "steps": 6995,
+          "activeEnergyKcal": 398,
+          "weightKg": 83.92,
+          "bodyFatPercent": 28.46
         }
       }
     },
@@ -10977,11 +11537,11 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
-        "weightKg": null,
-        "bodyMassIndex": null,
-        "bodyFatPercent": null
+        "steps": 2305,
+        "activeEnergyKcal": 480,
+        "weightKg": 83,
+        "bodyMassIndex": 31.6,
+        "bodyFatPercent": 27.6
       },
       "average7": {
         "sleepHours": null,
@@ -11004,24 +11564,24 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと5,695歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
-          "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
+          "79.0kgまであと21.0kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
-          "weightKg": null,
-          "bodyFatPercent": null,
+          "weightKg": 0,
+          "bodyFatPercent": 0,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 435,
+          "activeEnergyKcal": 273
         },
         "sevenDay": {
           "sleepHours": null,
-          "steps": 5872,
-          "activeEnergyKcal": 329,
-          "weightKg": 83.83,
-          "bodyFatPercent": 28.33
+          "steps": 4693,
+          "activeEnergyKcal": 355,
+          "weightKg": 83.77,
+          "bodyFatPercent": 28.32
         }
       }
     },
@@ -11049,8 +11609,8 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 9886,
+        "activeEnergyKcal": 314,
         "weightKg": null,
         "bodyMassIndex": null,
         "bodyFatPercent": null
@@ -11076,7 +11636,7 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数は基準クリア。今日は追加で追い込みすぎず、食事と筋トレの質を優先する。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
@@ -11085,15 +11645,15 @@
           "weightKg": null,
           "bodyFatPercent": null,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 7581,
+          "activeEnergyKcal": -166
         },
         "sevenDay": {
           "sleepHours": null,
-          "steps": 5872,
-          "activeEnergyKcal": 329,
-          "weightKg": 83.83,
-          "bodyFatPercent": 28.33
+          "steps": 5406,
+          "activeEnergyKcal": 352,
+          "weightKg": 83.77,
+          "bodyFatPercent": 28.32
         }
       }
     },
@@ -11150,18 +11710,18 @@
           "79.0kgまであと20.9kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
-          "weightKg": -0.1,
-          "bodyFatPercent": -0.6,
+          "weightKg": null,
+          "bodyFatPercent": null,
           "sleepHours": null,
-          "steps": 11312.5,
-          "activeEnergyKcal": 184
+          "steps": 3296.5,
+          "activeEnergyKcal": 77
         },
         "sevenDay": {
           "sleepHours": null,
-          "steps": 6769,
-          "activeEnergyKcal": 344,
-          "weightKg": 83.5,
-          "bodyFatPercent": 28.03
+          "steps": 5918,
+          "activeEnergyKcal": 360,
+          "weightKg": 83.55,
+          "bodyFatPercent": 28.12
         }
       }
     },
@@ -11226,10 +11786,10 @@
         },
         "sevenDay": {
           "sleepHours": null,
-          "steps": 6323,
-          "activeEnergyKcal": 311,
-          "weightKg": 83.15,
-          "bodyFatPercent": 27.92
+          "steps": 5664,
+          "activeEnergyKcal": 341,
+          "weightKg": 83.32,
+          "bodyFatPercent": 28.05
         }
       }
     },
@@ -11292,10 +11852,10 @@
         },
         "sevenDay": {
           "sleepHours": 4.75,
-          "steps": 6764,
-          "activeEnergyKcal": 346,
-          "weightKg": 83.28,
-          "bodyFatPercent": 27.86
+          "steps": 6573,
+          "activeEnergyKcal": 360,
+          "weightKg": 83.23,
+          "bodyFatPercent": 27.82
         }
       }
     },
@@ -11323,11 +11883,11 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
-        "weightKg": null,
-        "bodyMassIndex": null,
-        "bodyFatPercent": null
+        "steps": 2630,
+        "activeEnergyKcal": 409,
+        "weightKg": 83.8,
+        "bodyMassIndex": 31.9,
+        "bodyFatPercent": 27.6
       },
       "average7": {
         "sleepHours": null,
@@ -11350,24 +11910,24 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと5,370歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
-          "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
+          "79.0kgまであと21.8kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
-          "weightKg": null,
-          "bodyFatPercent": null,
+          "weightKg": 0,
+          "bodyFatPercent": 0,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -5898.5,
+          "activeEnergyKcal": -77
         },
         "sevenDay": {
           "sleepHours": 4.75,
-          "steps": 6571,
-          "activeEnergyKcal": 332,
-          "weightKg": 83.15,
-          "bodyFatPercent": 27.7
+          "steps": 5872,
+          "activeEnergyKcal": 362,
+          "weightKg": 83.23,
+          "bodyFatPercent": 27.67
         }
       }
     },
@@ -11395,8 +11955,8 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 19258,
+        "activeEnergyKcal": 858,
         "weightKg": null,
         "bodyMassIndex": null,
         "bodyFatPercent": null
@@ -11422,7 +11982,7 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数は基準クリア。今日は追加で追い込みすぎず、食事と筋トレの質を優先する。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
@@ -11431,15 +11991,15 @@
           "weightKg": null,
           "bodyFatPercent": null,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 16628,
+          "activeEnergyKcal": 449
         },
         "sevenDay": {
           "sleepHours": 4.75,
-          "steps": 8137,
-          "activeEnergyKcal": 374,
-          "weightKg": 83.2,
-          "bodyFatPercent": 27.73
+          "steps": 8356,
+          "activeEnergyKcal": 455,
+          "weightKg": 83.28,
+          "bodyFatPercent": 27.68
         }
       }
     },
@@ -11467,8 +12027,8 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 5025,
+        "activeEnergyKcal": 478,
         "weightKg": null,
         "bodyMassIndex": null,
         "bodyFatPercent": null
@@ -11494,7 +12054,7 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと2,975歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
@@ -11503,15 +12063,15 @@
           "weightKg": null,
           "bodyFatPercent": null,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -14233,
+          "activeEnergyKcal": -380
         },
         "sevenDay": {
           "sleepHours": 4.75,
-          "steps": 8137,
-          "activeEnergyKcal": 374,
-          "weightKg": 83.2,
-          "bodyFatPercent": 27.73
+          "steps": 8744,
+          "activeEnergyKcal": 454,
+          "weightKg": 83.35,
+          "bodyFatPercent": 27.7
         }
       }
     },
@@ -11539,8 +12099,8 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 3309,
+        "activeEnergyKcal": 242,
         "weightKg": null,
         "bodyMassIndex": null,
         "bodyFatPercent": null
@@ -11566,7 +12126,7 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと4,691歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
@@ -11575,15 +12135,15 @@
           "weightKg": null,
           "bodyFatPercent": null,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -1716,
+          "activeEnergyKcal": -236
         },
         "sevenDay": {
           "sleepHours": 4.75,
-          "steps": 8137,
-          "activeEnergyKcal": 374,
-          "weightKg": 83.2,
-          "bodyFatPercent": 27.73
+          "steps": 7805,
+          "activeEnergyKcal": 444,
+          "weightKg": 83.35,
+          "bodyFatPercent": 27.7
         }
       }
     },
@@ -11609,8 +12169,8 @@
       ],
       "metrics": {
         "sleepHours": 5.666666666666666,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 6808,
+        "activeEnergyKcal": 441,
         "weightKg": null,
         "bodyMassIndex": null,
         "bodyFatPercent": null
@@ -11634,9 +12194,9 @@
         "kgToTarget": null
       },
       "coaching": {
-        "topPriority": "未取得データを確認",
+        "topPriority": "回復を守りながら減量",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと1,192歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠が短いので、筋トレはフォーム重視で各種目2セットまで。夜は就寝前30分のスマホ時間を削る。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
@@ -11644,16 +12204,16 @@
         "deltas": {
           "weightKg": null,
           "bodyFatPercent": null,
-          "sleepHours": 0.92,
-          "steps": null,
-          "activeEnergyKcal": null
+          "sleepHours": null,
+          "steps": 3499,
+          "activeEnergyKcal": 199
         },
         "sevenDay": {
           "sleepHours": 5.21,
-          "steps": 5615,
-          "activeEnergyKcal": 366,
-          "weightKg": 83.35,
-          "bodyFatPercent": 28.1
+          "steps": 6894,
+          "activeEnergyKcal": 451,
+          "weightKg": 83.5,
+          "bodyFatPercent": 27.93
         }
       }
     },
@@ -11681,8 +12241,8 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 8451,
+        "activeEnergyKcal": 477,
         "weightKg": null,
         "bodyMassIndex": null,
         "bodyFatPercent": null
@@ -11708,7 +12268,7 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数は基準クリア。今日は追加で追い込みすぎず、食事と筋トレの質を優先する。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
@@ -11717,13 +12277,13 @@
           "weightKg": null,
           "bodyFatPercent": null,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 1643,
+          "activeEnergyKcal": 36
         },
         "sevenDay": {
           "sleepHours": 5.21,
-          "steps": 8529,
-          "activeEnergyKcal": 486,
+          "steps": 7716,
+          "activeEnergyKcal": 484,
           "weightKg": 83.8,
           "bodyFatPercent": 27.6
         }
@@ -11785,15 +12345,15 @@
           "weightKg": null,
           "bodyFatPercent": null,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -533,
+          "activeEnergyKcal": -113
         },
         "sevenDay": {
           "sleepHours": 5.67,
-          "steps": 7918,
-          "activeEnergyKcal": 364,
-          "weightKg": 82.8,
-          "bodyFatPercent": 28.7
+          "steps": 7628,
+          "activeEnergyKcal": 467,
+          "weightKg": 83.3,
+          "bodyFatPercent": 28.15
         }
       }
     },
@@ -11819,11 +12379,11 @@
       ],
       "metrics": {
         "sleepHours": 4.041666666666667,
-        "steps": null,
-        "activeEnergyKcal": null,
-        "weightKg": null,
-        "bodyMassIndex": null,
-        "bodyFatPercent": null
+        "steps": 4085,
+        "activeEnergyKcal": 406,
+        "weightKg": 82.8,
+        "bodyMassIndex": 31.5,
+        "bodyFatPercent": 28.7
       },
       "average7": {
         "sleepHours": null,
@@ -11844,24 +12404,24 @@
         "kgToTarget": null
       },
       "coaching": {
-        "topPriority": "未取得データを確認",
+        "topPriority": "回復を守りながら減量",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと3,915歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠が短いので、筋トレはフォーム重視で各種目2セットまで。夜は就寝前30分のスマホ時間を削る。",
-          "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
-          "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
+          "体脂肪率は高め。主食を抜くより、毎食たんぱく質を先に食べて間食を1回減らす。",
+          "79.0kgまであと20.8kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
-          "weightKg": null,
-          "bodyFatPercent": null,
+          "weightKg": 0,
+          "bodyFatPercent": 0,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -3833,
+          "activeEnergyKcal": 42
         },
         "sevenDay": {
           "sleepHours": 4.85,
-          "steps": 7918,
-          "activeEnergyKcal": 364,
+          "steps": 7836,
+          "activeEnergyKcal": 467,
           "weightKg": 82.8,
           "bodyFatPercent": 28.7
         }
@@ -11889,8 +12449,8 @@
       ],
       "metrics": {
         "sleepHours": 5.166666666666667,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 2912,
+        "activeEnergyKcal": 404,
         "weightKg": null,
         "bodyMassIndex": null,
         "bodyFatPercent": null
@@ -11914,9 +12474,9 @@
         "kgToTarget": null
       },
       "coaching": {
-        "topPriority": "未取得データを確認",
+        "topPriority": "回復を守りながら減量",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと5,088歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠が短いので、筋トレはフォーム重視で各種目2セットまで。夜は就寝前30分のスマホ時間を削る。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
@@ -11925,13 +12485,13 @@
           "weightKg": null,
           "bodyFatPercent": null,
           "sleepHours": 1.13,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -1173,
+          "activeEnergyKcal": -2
         },
         "sevenDay": {
           "sleepHours": 4.96,
-          "steps": 7918,
-          "activeEnergyKcal": 364,
+          "steps": 5501,
+          "activeEnergyKcal": 402,
           "weightKg": 82.8,
           "bodyFatPercent": 28.7
         }
@@ -11991,15 +12551,15 @@
           "weightKg": null,
           "bodyFatPercent": null,
           "sleepHours": 3.83,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -777.5,
+          "activeEnergyKcal": -49
         },
         "sevenDay": {
           "sleepHours": 5.97,
-          "steps": 5026,
-          "activeEnergyKcal": 360,
-          "weightKg": 83.2,
-          "bodyFatPercent": 28.5
+          "steps": 5088,
+          "activeEnergyKcal": 384,
+          "weightKg": 83.07,
+          "bodyFatPercent": 28.57
         }
       }
     },
@@ -12027,11 +12587,11 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
-        "weightKg": null,
-        "bodyMassIndex": null,
-        "bodyFatPercent": null
+        "steps": 4193,
+        "activeEnergyKcal": 301,
+        "weightKg": 83.6,
+        "bodyMassIndex": 31.9,
+        "bodyFatPercent": 28.3
       },
       "average7": {
         "sleepHours": null,
@@ -12054,22 +12614,22 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと3,807歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
-          "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
-          "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
+          "体脂肪率は高め。主食を抜くより、毎食たんぱく質を先に食べて間食を1回減らす。",
+          "79.0kgまであと21.6kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
-          "weightKg": null,
-          "bodyFatPercent": null,
+          "weightKg": 0,
+          "bodyFatPercent": 0,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 2058.5,
+          "activeEnergyKcal": -54
         },
         "sevenDay": {
           "sleepHours": 5.97,
-          "steps": 5026,
-          "activeEnergyKcal": 360,
+          "steps": 5215,
+          "activeEnergyKcal": 393,
           "weightKg": 83.2,
           "bodyFatPercent": 28.5
         }
@@ -12131,15 +12691,15 @@
           "weightKg": 0.2,
           "bodyFatPercent": 0.1,
           "sleepHours": null,
-          "steps": 7230.5,
-          "activeEnergyKcal": 71
+          "steps": 5172,
+          "activeEnergyKcal": 125
         },
         "sevenDay": {
           "sleepHours": 6.07,
-          "steps": 6473,
-          "activeEnergyKcal": 382,
-          "weightKg": 83.4,
-          "bodyFatPercent": 28.47
+          "steps": 5580,
+          "activeEnergyKcal": 390,
+          "weightKg": 83.32,
+          "bodyFatPercent": 28.48
         }
       }
     },
@@ -12167,11 +12727,11 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
-        "weightKg": null,
-        "bodyMassIndex": null,
-        "bodyFatPercent": null
+        "steps": 8928,
+        "activeEnergyKcal": 438,
+        "weightKg": 83.8,
+        "bodyMassIndex": 31.9,
+        "bodyFatPercent": 28.4
       },
       "average7": {
         "sleepHours": null,
@@ -12194,22 +12754,22 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数は基準クリア。今日は追加で追い込みすぎず、食事と筋トレの質を優先する。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
-          "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
-          "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
+          "体脂肪率は高め。主食を抜くより、毎食たんぱく質を先に食べて間食を1回減らす。",
+          "79.0kgまであと21.8kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
-          "weightKg": null,
-          "bodyFatPercent": null,
+          "weightKg": 0,
+          "bodyFatPercent": 0,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -437,
+          "activeEnergyKcal": 12
         },
         "sevenDay": {
           "sleepHours": 6.07,
-          "steps": 6473,
-          "activeEnergyKcal": 382,
+          "steps": 5648,
+          "activeEnergyKcal": 385,
           "weightKg": 83.4,
           "bodyFatPercent": 28.47
         }
@@ -12237,8 +12797,8 @@
       ],
       "metrics": {
         "sleepHours": 7.75,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 2832,
+        "activeEnergyKcal": 174,
         "weightKg": null,
         "bodyMassIndex": null,
         "bodyFatPercent": null
@@ -12262,9 +12822,9 @@
         "kgToTarget": null
       },
       "coaching": {
-        "topPriority": "未取得データを確認",
+        "topPriority": "活動量を戻す",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと5,168歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "筋トレは週3回ペースを維持。今日は下半身・背中・体幹のどれかを20分だけ実行する。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
@@ -12273,15 +12833,15 @@
           "weightKg": null,
           "bodyFatPercent": null,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -6096,
+          "activeEnergyKcal": -264
         },
         "sevenDay": {
           "sleepHours": 6.49,
-          "steps": 5750,
-          "activeEnergyKcal": 391,
-          "weightKg": 83.7,
-          "bodyFatPercent": 28.35
+          "steps": 4921,
+          "activeEnergyKcal": 358,
+          "weightKg": 83.52,
+          "bodyFatPercent": 28.42
         }
       }
     },
@@ -12309,8 +12869,8 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 175,
+        "activeEnergyKcal": 83,
         "weightKg": null,
         "bodyMassIndex": null,
         "bodyFatPercent": null
@@ -12336,7 +12896,7 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと7,825歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
@@ -12345,13 +12905,13 @@
           "weightKg": null,
           "bodyFatPercent": null,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -2657,
+          "activeEnergyKcal": -91
         },
         "sevenDay": {
           "sleepHours": 7.31,
-          "steps": 5750,
-          "activeEnergyKcal": 391,
+          "steps": 4363,
+          "activeEnergyKcal": 312,
           "weightKg": 83.7,
           "bodyFatPercent": 28.35
         }
@@ -12379,8 +12939,8 @@
       ],
       "metrics": {
         "sleepHours": 8.125,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 1550,
+        "activeEnergyKcal": 377,
         "weightKg": null,
         "bodyMassIndex": null,
         "bodyFatPercent": null
@@ -12404,9 +12964,9 @@
         "kgToTarget": null
       },
       "coaching": {
-        "topPriority": "未取得データを確認",
+        "topPriority": "活動量を戻す",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと6,450歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "筋トレは週3回ペースを維持。今日は下半身・背中・体幹のどれかを20分だけ実行する。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
@@ -12414,14 +12974,14 @@
         "deltas": {
           "weightKg": null,
           "bodyFatPercent": null,
-          "sleepHours": 0.38,
-          "steps": null,
-          "activeEnergyKcal": null
+          "sleepHours": null,
+          "steps": 1375,
+          "activeEnergyKcal": 294
         },
         "sevenDay": {
           "sleepHours": 8.29,
-          "steps": 5750,
-          "activeEnergyKcal": 391,
+          "steps": 4168,
+          "activeEnergyKcal": 308,
           "weightKg": 83.7,
           "bodyFatPercent": 28.35
         }
@@ -12451,8 +13011,8 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 1741,
+        "activeEnergyKcal": 313,
         "weightKg": null,
         "bodyMassIndex": null,
         "bodyFatPercent": null
@@ -12478,7 +13038,7 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと6,259歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kg目標は達成圏。リバウンド防止として筋トレと睡眠を崩さない。"
@@ -12487,15 +13047,15 @@
           "weightKg": null,
           "bodyFatPercent": null,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 191,
+          "activeEnergyKcal": -64
         },
         "sevenDay": {
           "sleepHours": 7.94,
-          "steps": 9365,
-          "activeEnergyKcal": 426,
-          "weightKg": 83.8,
-          "bodyFatPercent": 28.4
+          "steps": 4112,
+          "activeEnergyKcal": 302,
+          "weightKg": 83.73,
+          "bodyFatPercent": 28.37
         }
       }
     },
@@ -12555,15 +13115,15 @@
           "weightKg": null,
           "bodyFatPercent": null,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 1070,
+          "activeEnergyKcal": 28
         },
         "sevenDay": {
           "sleepHours": 7.94,
-          "steps": 6088,
-          "activeEnergyKcal": 384,
-          "weightKg": 82.5,
-          "bodyFatPercent": 28.25
+          "steps": 3915,
+          "activeEnergyKcal": 307,
+          "weightKg": 82.93,
+          "bodyFatPercent": 28.3
         }
       }
     },
@@ -12593,8 +13153,8 @@
       ],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 2174,
+        "activeEnergyKcal": 347,
         "weightKg": 80.9,
         "bodyMassIndex": 30.8,
         "bodyFatPercent": 27.6
@@ -12620,7 +13180,7 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと5,826歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kgまであと18.9kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
@@ -12629,15 +13189,15 @@
           "weightKg": -0.3,
           "bodyFatPercent": -0.5,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": -637,
+          "activeEnergyKcal": 6
         },
         "sevenDay": {
           "sleepHours": 7.94,
-          "steps": 2811,
-          "activeEnergyKcal": 341,
-          "weightKg": 81.05,
-          "bodyFatPercent": 27.85
+          "steps": 2887,
+          "activeEnergyKcal": 296,
+          "weightKg": 81.97,
+          "bodyFatPercent": 28.03
         }
       }
     },
@@ -12649,8 +13209,8 @@
       "missing": [],
       "metrics": {
         "sleepHours": null,
-        "steps": null,
-        "activeEnergyKcal": null,
+        "steps": 2536,
+        "activeEnergyKcal": 255,
         "weightKg": 80.9,
         "bodyMassIndex": 30.8,
         "bodyFatPercent": 27.6
@@ -12676,7 +13236,7 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数データは未取得。今日の最低ラインは8,000歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと5,464歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は管理圏内。体重だけで判断せず、筋トレ継続で見た目の変化を狙う。",
           "79.0kgまであと18.9kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
@@ -12685,15 +13245,137 @@
           "weightKg": 0,
           "bodyFatPercent": 0,
           "sleepHours": null,
-          "steps": null,
-          "activeEnergyKcal": null
+          "steps": 362,
+          "activeEnergyKcal": -92
         },
         "sevenDay": {
           "sleepHours": 7.94,
-          "steps": 2811,
-          "activeEnergyKcal": 341,
+          "steps": 1974,
+          "activeEnergyKcal": 270,
           "weightKg": 81,
           "bodyFatPercent": 27.77
+        }
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "status": "posted_or_generated",
+      "bodyCompositionDate": "2026-12-16",
+      "readiness": {
+        "ready": true,
+        "checks": {
+          "healthData": true,
+          "sleepData": true,
+          "bodyComposition": true,
+          "ringConnInHealthData": true
+        },
+        "missing": [],
+        "warnings": []
+      },
+      "missing": [],
+      "metrics": {
+        "sleepHours": 6.208611111111111,
+        "steps": 1955.5,
+        "activeEnergyKcal": 250,
+        "weightKg": 80.6,
+        "bodyMassIndex": 30.7,
+        "bodyFatPercent": 28.1
+      },
+      "average7": {
+        "sleepHours": 6.95,
+        "steps": 1848.86,
+        "activeEnergyKcal": 280.86,
+        "weightKg": 81.22,
+        "bodyFatPercent": 28.25
+      },
+      "diffFromAverage7": {
+        "sleepHours": -0.74,
+        "steps": 107,
+        "activeEnergyKcal": -31,
+        "weightKg": -0.6,
+        "bodyFatPercent": -0.1
+      },
+      "goal": {
+        "weightTargetKg": 79,
+        "kgToTarget": 1.6
+      },
+      "coaching": {
+        "topPriority": "活動量を戻す",
+        "actions": [
+          "歩数はあと6,044歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "筋トレは週3回ペースを維持。今日は下半身・背中・体幹のどれかを20分だけ実行する。",
+          "体脂肪率は高め。主食を抜くより、毎食たんぱく質を先に食べて間食を1回減らす。",
+          "79.0kgまであと18.6kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
+        ],
+        "deltas": {
+          "weightKg": -0.3,
+          "bodyFatPercent": 0.5,
+          "sleepHours": null,
+          "steps": -580.5,
+          "activeEnergyKcal": -5
+        },
+        "sevenDay": {
+          "sleepHours": 7.17,
+          "steps": 1849,
+          "activeEnergyKcal": 281,
+          "weightKg": 80.9,
+          "bodyFatPercent": 27.85
+        }
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "status": "body_only",
+      "bodyCompositionDate": "2026-12-16",
+      "readiness": null,
+      "missing": [],
+      "metrics": {
+        "sleepHours": null,
+        "steps": 2422,
+        "activeEnergyKcal": 79,
+        "weightKg": 80.6,
+        "bodyMassIndex": 30.7,
+        "bodyFatPercent": 28.1
+      },
+      "average7": {
+        "sleepHours": null,
+        "steps": null,
+        "activeEnergyKcal": null,
+        "weightKg": null,
+        "bodyFatPercent": null
+      },
+      "diffFromAverage7": {
+        "sleepHours": null,
+        "steps": null,
+        "activeEnergyKcal": null,
+        "weightKg": null,
+        "bodyFatPercent": null
+      },
+      "goal": {
+        "weightTargetKg": 62,
+        "kgToTarget": null
+      },
+      "coaching": {
+        "topPriority": "未取得データを確認",
+        "actions": [
+          "歩数はあと5,578歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
+          "体脂肪率は高め。主食を抜くより、毎食たんぱく質を先に食べて間食を1回減らす。",
+          "79.0kgまであと18.6kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
+        ],
+        "deltas": {
+          "weightKg": 0,
+          "bodyFatPercent": 0,
+          "sleepHours": null,
+          "steps": 466.5,
+          "activeEnergyKcal": -171
+        },
+        "sevenDay": {
+          "sleepHours": 7.17,
+          "steps": 2170,
+          "activeEnergyKcal": 280,
+          "weightKg": 80.84,
+          "bodyFatPercent": 27.9
         }
       }
     }
