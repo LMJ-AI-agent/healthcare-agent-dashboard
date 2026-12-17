@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T03:00:17.748Z",
-  "recordCount": 199,
+  "generatedAt": "2026-12-17T03:00:16.399Z",
+  "recordCount": 200,
   "goals": {
     "weightKg": 62,
     "deadline": "2028-07-22",
@@ -13325,17 +13325,85 @@
     },
     {
       "date": "2026-12-16",
+      "status": "posted_or_generated",
+      "bodyCompositionDate": "2026-12-17",
+      "readiness": {
+        "ready": true,
+        "checks": {
+          "healthData": true,
+          "sleepData": false,
+          "bodyComposition": true,
+          "ringConnInHealthData": true
+        },
+        "missing": [],
+        "warnings": [
+          "sleepData"
+        ]
+      },
+      "missing": [],
+      "metrics": {
+        "sleepHours": null,
+        "steps": 4961.386511892414,
+        "activeEnergyKcal": 278,
+        "weightKg": 81.1,
+        "bodyMassIndex": 30.9,
+        "bodyFatPercent": 28.3
+      },
+      "average7": {
+        "sleepHours": 6.95,
+        "steps": 2532.63,
+        "activeEnergyKcal": 308.71,
+        "weightKg": 81.2,
+        "bodyFatPercent": 28.26
+      },
+      "diffFromAverage7": {
+        "sleepHours": null,
+        "steps": 2429,
+        "activeEnergyKcal": -31,
+        "weightKg": -0.1,
+        "bodyFatPercent": 0
+      },
+      "goal": {
+        "weightTargetKg": 79,
+        "kgToTarget": 2.1
+      },
+      "coaching": {
+        "topPriority": "未取得データを確認",
+        "actions": [
+          "歩数はあと3,039歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
+          "体脂肪率は高め。主食を抜くより、毎食たんぱく質を先に食べて間食を1回減らす。",
+          "79.0kgまであと19.1kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
+        ],
+        "deltas": {
+          "weightKg": 0.5,
+          "bodyFatPercent": 0.2,
+          "sleepHours": null,
+          "steps": 3005.89,
+          "activeEnergyKcal": 28
+        },
+        "sevenDay": {
+          "sleepHours": 7.17,
+          "steps": 2533,
+          "activeEnergyKcal": 309,
+          "weightKg": 80.94,
+          "bodyFatPercent": 27.94
+        }
+      }
+    },
+    {
+      "date": "2026-12-17",
       "status": "body_only",
-      "bodyCompositionDate": "2026-12-16",
+      "bodyCompositionDate": "2026-12-17",
       "readiness": null,
       "missing": [],
       "metrics": {
         "sleepHours": null,
-        "steps": 2422,
-        "activeEnergyKcal": 79,
-        "weightKg": 80.6,
-        "bodyMassIndex": 30.7,
-        "bodyFatPercent": 28.1
+        "steps": 178,
+        "activeEnergyKcal": 2,
+        "weightKg": 81.1,
+        "bodyMassIndex": 30.9,
+        "bodyFatPercent": 28.3
       },
       "average7": {
         "sleepHours": null,
@@ -13358,24 +13426,24 @@
       "coaching": {
         "topPriority": "未取得データを確認",
         "actions": [
-          "歩数はあと5,578歩。昼食後10分、夕方10分の2回に分けて歩く。",
+          "歩数はあと7,822歩。昼食後10分、夕方10分の2回に分けて歩く。",
           "睡眠データは未取得。回復状態が読めないので、筋トレは20分以内でフォーム重視にする。",
           "体脂肪率は高め。主食を抜くより、毎食たんぱく質を先に食べて間食を1回減らす。",
-          "79.0kgまであと18.6kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
+          "79.0kgまであと19.1kg。2週間で1kg減のペースなら、今日は小さく確実に削る日。"
         ],
         "deltas": {
           "weightKg": 0,
           "bodyFatPercent": 0,
           "sleepHours": null,
-          "steps": 466.5,
-          "activeEnergyKcal": -171
+          "steps": -4783.39,
+          "activeEnergyKcal": -276
         },
         "sevenDay": {
-          "sleepHours": 7.17,
-          "steps": 2170,
-          "activeEnergyKcal": 280,
-          "weightKg": 80.84,
-          "bodyFatPercent": 27.9
+          "sleepHours": 6.21,
+          "steps": 2337,
+          "activeEnergyKcal": 255,
+          "weightKg": 80.97,
+          "bodyFatPercent": 28
         }
       }
     }
